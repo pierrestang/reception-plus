@@ -1,0 +1,497 @@
+{
+  "intro": "",
+  "procedures": [
+    {
+      "id": "reservation-ota",
+      "theme": "Réservation",
+      "titre": "Réservation en ligne",
+      "etapes": [
+        "Coordonnées : vérifier le téléphone (sinon, le récupérer sur Booking ; une double authentification peut être demandée par appel sur le téléphone de l'hôtel) et le mail. Mettre 00000 en code postal et DIV en ville. Client étranger : saisir le numéro de pièce d'identité (« Modifier ce client »).",
+        "Séjour : vérifier le nombre de personnes (ajuster la réservation s'il n'est pas cohérent), la formule (en demi-pension, ajouter l'icône restaurant) et, si on les connaît, les heures d'arrivée et de départ.",
+        "Remarques du client (lit bébé…) : les saisir en commentaire dans la réservation pour prévenir l'équipe ménage.",
+        "Groupe (une personne qui réserve plusieurs chambres) : appliquer le même code couleur à toutes ses chambres.",
+        {
+          "texte": "Encaissement selon la politique d'annulation : non remboursable → débiter la carte virtuelle tout de suite ; annulation gratuite → ne pas la débiter. No-show : facturer quand le client prévient qu'il ne vient pas, ou le lendemain de sa date d'arrivée prévue.",
+          "details": {
+            "titre": "Débiter la carte virtuelle",
+            "items": [
+              "Trouver le montant : « VCC Current Balance », ou sur Booking (infos de paiement, carte de crédit virtuelle).",
+              "Onglet Facturation → + Arrhes → Carte bancaire → sélectionner « Carte Booking ».",
+              "Vérifier le montant : il doit être égal au montant de la chambre, sauf si des prestations ont été ajoutées après la réservation.",
+              "Cliquer sur Encaisser. La ligne apparaît dans Arrhes – Payline.",
+              "VCC à débiter plus tard : choisir une notification pour se faire rappeler la date du débit et renseigner l'heure à laquelle débiter, sinon la notification arrive trop tôt."
+            ]
+          }
+        },
+        "Réservation à reprendre plus tard : activer une notification pour se faire relancer, puis la désactiver une fois la réservation traitée.",
+        "Valider : cliquer sur la petite coche à gauche des dates de séjour."
+      ]
+    },
+    {
+      "id": "reservation-telephone",
+      "theme": "Réservation",
+      "titre": "Réservation par téléphone",
+      "etapes": [
+        "Demander le nom du client, le nombre de personnes, la formule (TO), s'il veut la demi-pension et son heure d'arrivée.",
+        "Annoncer le prix.",
+        "Enregistrer sa carte bancaire dans « Chambres »."
+      ]
+    },
+    {
+      "id": "check-in",
+      "theme": "L'arrivée",
+      "titre": "Check-in",
+      "etapes": [
+        "Souhaiter la bienvenue à l'hôtel et demander le nom du client.",
+        "Confirmer le nombre de personnes, la durée du séjour et la formule. Rappeler que le petit-déjeuner est compris ; sans demi-pension, la proposer.",
+        "Faire vérifier l'adresse mail et le numéro de téléphone.",
+        "Garantie bancaire de 300 € : sur le TPE, taper PLBS ; le client insère sa carte physique. Proposer le ticket au client et noter le numéro de la chambre sur le ticket commerçant.",
+        {
+          "texte": "Facture : demander si le client en veut une.",
+          "details": {
+            "titre": "Si le client veut une facture",
+            "items": [
+              "Toujours : 00000 en code postal et DIV en ville.",
+              "Non : cliquer sur « Créer la facture ».",
+              "Particulier : renseigner son adresse (facultative) dans la fiche.",
+              "Entreprise : se mettre sur « Entreprise », STE en civilité, adresse, ville et n° de TVA obligatoires ; le nom de l'entreprise peut remplacer celui du client, dont on note le nom et le prénom dans le rooming."
+            ]
+          }
+        },
+        "Encaisser le reste : CB au TPE, espèces ou chèques ANCV (papier). Proposer le ticket client, garder le ticket commerçant et noter le numéro de la chambre dessus.",
+        "Remettre les cartes-clés.",
+        "Donner les infos clés : petit-déjeuner de 7h à 10h, dîner à partir de 19h (dernier service à 21h), bar de 17h à 2h.",
+        "Ski room : demander si le client en a besoin et expliquer comment choisir le code du casier.",
+        "Demander s'il y a des restrictions alimentaires, notamment le gluten.",
+        "Encaisser dans Thaïs : facturation, tout sélectionner, vérifier les montants et mettre « encaissé ».",
+        "Ranger dans le classeur : la fiche client, la garantie et la facture PLBS."
+      ]
+    },
+    {
+      "id": "ouverture-spa",
+      "theme": "L'arrivée",
+      "titre": "Spa",
+      "groupes": [
+        {
+          "titre": "Réservation",
+          "etapes": [
+            "Avant de réserver un créneau, vérifier qu'il ne tombe pas pendant le ménage du spa.",
+            "Ajouter la ligne des soins dans Thaïs."
+          ]
+        },
+        {
+          "titre": "Préparation",
+          "etapes": [
+            "Allumer le hammam et le sauna.",
+            "Retirer la capote du jacuzzi et la ranger dans la salle de séminaire.",
+            "Disposer les serviettes et les bouteilles d'eau."
+          ]
+        },
+        {
+          "titre": "Suivi des séances",
+          "etapes": [
+            "Suivre le planning des créneaux et programmer une alarme à l'heure de fin de chaque séance.",
+            "À la fin de chaque séance : passer la raclette, mettre les serviettes utilisées à la machine et jeter les bouteilles d'eau."
+          ]
+        },
+        {
+          "titre": "Fermeture",
+          "etapes": [
+            "Éteindre le hammam et le sauna.",
+            "Remettre la capote du jacuzzi.",
+            "Lancer la machine à laver.",
+            "Lancer le sèche-linge.",
+            "Ranger les serviettes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check-out",
+      "theme": "Le départ",
+      "titre": "Check-out",
+      "etapes": [
+        "Check-out jusqu'à 10h : Angela prévient les clients encore en chambre que c'est l'heure de partir.",
+        "Vérifier le solde et faire payer le reste.",
+        {
+          "texte": "Facture : demander si le client en veut une.",
+          "details": {
+            "titre": "Si le client veut une facture",
+            "items": [
+              "Toujours : 00000 en code postal et DIV en ville.",
+              "Non : cliquer sur « Créer la facture ».",
+              "Particulier : renseigner son adresse (facultative) dans la fiche.",
+              "Entreprise : se mettre sur « Entreprise », STE en civilité, adresse, ville et n° de TVA obligatoires ; le nom de l'entreprise peut remplacer celui du client, dont on note le nom et le prénom dans le rooming."
+            ]
+          }
+        },
+        "Dans Thaïs : sélectionner toute la facture grâce à la case et cocher « le client s'oppose ». Le bon de commande peut être imprimé.",
+        "Remettre le casier de la ski room à zéro avec la clé (la procédure est écrite sur place)."
+      ]
+    },
+    {
+      "id": "shift-matin",
+      "theme": "Tâches du shift",
+      "titre": "Checklist matin",
+      "puces": true,
+      "groupes": [
+        {
+          "titre": "Prise de poste (7h)",
+          "etapes": [
+            {
+              "id": "m-passation-nuit",
+              "texte": "Passation - Matin",
+              "details": {
+                "titre": "Cas particuliers",
+                "items": [
+                  {
+                    "cas": "Arrivée tardive :",
+                    "texte": "le client passe faire son check-in le matin (garantie de 300 €, taxe de séjour). Pas venu à 12h → l'appeler."
+                  },
+                  {
+                    "cas": "No-show :",
+                    "texte": "Thaïs → participants à 0 dans le dossier client et chambre « Propre » sur la fiche ménage → encaisser le montant dû si possible → Booking → « Déclarer le no-show » → prévenir l'équipe du petit-déjeuner."
+                  },
+                  {
+                    "cas": "Départ dans la nuit :",
+                    "texte": "check-out sur Thaïs → prévenir l'équipe ménage."
+                  }
+                ]
+              }
+            },
+            {
+              "id": "m-pc-imprimante-outlook-booking",
+              "texte": "PC : imprimante, Outlook, Booking, YouTube."
+            },
+            {
+              "id": "m-connecter-thais-verifier-cloture",
+              "texte": "Se connecter à Thaïs : vérifier la clôture de caisse, vérifier les réservations spa.",
+              "details": {
+                "titre": "Réservation spa prise hors site (téléphone ou mail)",
+                "items": [
+                  "Le produit spa s'affiche dans « Service » sur Thaïs : le transférer sur la chambre du client."
+                ]
+              }
+            },
+            {
+              "id": "m-aide-mise-place-pdj",
+              "texte": "Aide à la mise en place PDJ (optionnel)"
+            }
+          ]
+        },
+        {
+          "titre": "Avant les départs",
+          "etapes": [
+            {
+              "id": "m-verifier-fiche-menage-jour",
+              "texte": "Vérifier la fiche ménage du jour : arrivées, départs, recouches, nombre de personnes et couchages.",
+              "lien": "fiche-menage"
+            },
+            {
+              "id": "m-reperer-clients-qui-partent",
+              "texte": "Repérer les clients qui partent aujourd'hui et qui ont un solde à payer."
+            }
+          ]
+        },
+        {
+          "titre": "Pendant les départs (jusqu'à 10h)",
+          "etapes": [
+            {
+              "id": "m-faire-check-out-fil",
+              "texte": "Faire les check-out au fil des départs : encaisser le solde s'il en reste un, récupérer les cartes de chambre, puis envoyer le numéro de la chambre libérée dans le groupe ménage.",
+              "lien": "check-out",
+              "details": {
+                "titre": "Encaisser un solde",
+                "items": [
+                  "Onglet Facturation → demander au client s'il veut une facture.",
+                  "« Créer la facture » → choisir le mode de règlement → Encaisser."
+                ]
+              }
+            },
+            {
+              "id": "m-entre-deux-departs-repondre",
+              "texte": "Entre deux départs : répondre aux mails des clients."
+            },
+            {
+              "id": "m-entre-deux-departs-traiter",
+              "texte": "Entre deux départs : traiter les notifications Thaïs (nouvelles réservations).",
+              "lien": "reservation-ota"
+            },
+            {
+              "id": "m-entre-deux-departs-appels-manques",
+              "texte": "Entre deux départs : consulter les appels manqués."
+            }
+          ]
+        },
+        {
+          "titre": "Une fois tous les clients partis",
+          "etapes": [
+            {
+              "id": "m-verifier-que-toutes-cartes",
+              "texte": "Vérifier que toutes les cartes de chambre sont rendues ; sinon, appeler les clients concernés."
+            },
+            {
+              "id": "m-reinitialiser-casiers-ski-room",
+              "texte": "Réinitialiser les casiers de la ski room des clients partis (avec la liste des départs)."
+            },
+            {
+              "id": "m-encoder-cartes-arrivees-jour",
+              "texte": "Encoder les cartes des arrivées du jour : une carte pour 2 personnes, dans son support avec un papier casier à skis, rangées par numéro dans la petite caisse."
+            }
+          ]
+        },
+        {
+          "titre": "Fin de matinée",
+          "etapes": [
+            {
+              "id": "m-petit-dejeuner-termine-aspirateur",
+              "texte": "Aspirateur et serpillière - uniquement le lundi"
+            }
+          ]
+        },
+        {
+          "titre": "Fin de shift",
+          "etapes": [
+            {
+              "id": "m-sortir-classeur-jaune-fiches",
+              "texte": "Sortir du classeur jaune les fiches des clients partis, puis clôturer leurs pré-autorisations sur le TPE (jamais avant leur check-out).",
+              "details": {
+                "titre": "Clôturer une pré-autorisation",
+                "items": [
+                  "TPE : PLBS → Clôture → numéro du dossier client (en bas du ticket) → montant 0 € → valider.",
+                  "Agrafer le ticket de clôture sur la fiche client.",
+                  "Toutes les clôtures faites : fiches dans une pochette plastique, rangée dans le classeur bleu « CLÔTURE PLBS »."
+                ]
+              }
+            },
+            {
+              "id": "m-ranger-fiche-menage-dans",
+              "texte": "Ranger la fiche ménage dans le classeur « CLÔTURE PLBS »."
+            },
+            {
+              "id": "m-passation-soir",
+              "texte": "Passation - Soir"
+            },
+            {
+              "id": "m-deconnecter-thais",
+              "texte": "Se déconnecter de Thaïs."
+            }
+          ]
+        }
+      ],
+      "checklist": true,
+      "resume": "Dans l'ordre de la matinée : certaines tâches attendent que tous les clients soient partis."
+    },
+    {
+      "id": "shift-apres-midi",
+      "theme": "Tâches du shift",
+      "titre": "Checklist soir",
+      "groupes": [
+        {
+          "titre": "Prise de poste (13h)",
+          "etapes": [
+            {
+              "id": "s-passation-matin",
+              "texte": "Passation - Matin",
+              "details": {
+                "titre": "Lui reste-t-il des choses à faire ?",
+                "items": [
+                  "Clôture des pré-autorisations.",
+                  "Déverrouillage de la ski room.",
+                  "Restaurant nettoyé.",
+                  "Bagages en attente."
+                ]
+              }
+            },
+            {
+              "id": "s-connecter-thais-verifier-reservations",
+              "texte": "Se connecter à Thaïs : vérifier les réservations spa, prendre connaissance des arrivées du jour.",
+              "details": {
+                "titre": "Réservation spa prise hors site (téléphone ou mail)",
+                "items": [
+                  "Le produit spa s'affiche dans « Service » sur Thaïs : le transférer sur la chambre du client."
+                ]
+              }
+            },
+            {
+              "id": "s-repondre-mails-clients",
+              "texte": "Répondre aux mails des clients."
+            },
+            {
+              "id": "s-traiter-notifications-thais-nouvelles",
+              "texte": "Traiter les notifications Thaïs (nouvelles réservations).",
+              "lien": "reservation-ota"
+            }
+          ]
+        },
+        {
+          "titre": "Pendant le shift",
+          "etapes": [
+            {
+              "id": "s-accueillir-clients-arrivee",
+              "texte": "Accueillir les clients en arrivée.",
+              "lien": "check-in"
+            },
+            {
+              "id": "s-preparer-arrivees-lendemain-fiche",
+              "texte": "Préparer les arrivées du lendemain : une fiche accueil par réservation, classées par numéro."
+            },
+            {
+              "id": "s-faire-fiche-menage-arrivees",
+              "texte": "Faire la fiche ménage : arrivées, départs, recouches, nombre de personnes, lits. La mettre à jour en cas d'annulation ou de réservation de dernière minute.",
+              "lien": "fiche-menage"
+            },
+            {
+              "id": "s-lingerie-1-laver-secher",
+              "texte": "Lingerie (-1) : laver et sécher les serviettes du spa, torchons, chiffons et serpillières, plier les serviettes du spa en 4."
+            },
+            {
+              "id": "s-whatsapp-envoyer-laurence-nombre",
+              "texte": "WhatsApp : envoyer à Laurence le nombre de petits-déjeuners du lendemain."
+            },
+            {
+              "id": "s-aide-service-plonge-debarrassage",
+              "texte": "Aide au service : plonge, débarrassage (optionnel)"
+            },
+            {
+              "id": "s-nettoyer-machine-cafe-optionnel",
+              "texte": "Nettoyer la machine à café - si nécessaire"
+            }
+          ]
+        },
+        {
+          "titre": "Vers 22h30",
+          "etapes": [
+            {
+              "id": "s-imprimer-liste-departs-lendemain",
+              "texte": "Imprimer la liste des départs du lendemain.",
+              "details": {
+                "titre": "Où la trouver",
+                "items": [
+                  "Thaïs → Dashboard → Check-out → changer la date.",
+                  "Filtre à droite : cliquer sur le logo à côté de « Chambres ».",
+                  "Clic droit → imprimer la page."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "titre": "Fin de shift",
+          "etapes": [
+            {
+              "id": "s-cloturer-caisse",
+              "texte": "Clôturer la caisse.",
+              "lien": "caisse"
+            },
+            {
+              "id": "s-spa-remettre-couverture-noire",
+              "texte": "Spa : remettre la couverture noire du jacuzzi, ouvrir la porte du hammam."
+            },
+            {
+              "id": "s-passation-nuit",
+              "texte": "Passation - Nuit",
+              "details": {
+                "titre": "À transmettre",
+                "items": [
+                  "Arrivées tardives.",
+                  "Serviettes du spa à mettre à sécher.",
+                  "Papiers des casiers à skis à découper."
+                ]
+              }
+            },
+            {
+              "id": "s-deconnecter-thais",
+              "texte": "Se déconnecter de Thaïs."
+            },
+            {
+              "id": "s-ranger-caisse-especes-rouge",
+              "texte": "Ranger la caisse espèces rouge dans la réserve."
+            }
+          ]
+        }
+      ],
+      "checklist": true,
+      "resume": "Dans l'ordre de l'après-midi et de la soirée."
+    },
+    {
+      "id": "shift-nuit",
+      "theme": "Tâches du shift",
+      "titre": "Checklist nuit",
+      "checklist": true,
+      "groupes": []
+    },
+    {
+      "id": "caisse",
+      "theme": "Tâches du shift",
+      "titre": "Caisse",
+      "puces": true,
+      "resume": "Avant de partir, à la fin de ton shift.",
+      "etapes": [
+        "Vérifier tous les modes de paiement : Thaïs → Contrôle de caisse → utilisateurs : ton nom + Support (s'il apparaît).",
+        "Espèces encaissées dans la journée : à mettre à part dans une enveloppe « CAISSE », avec la date et ton nom écrits dessus.",
+        "Chèques ANCV : vérifier que le bon montant a été récupéré ; chèques tamponnés, avec le nom et l'adresse écrits.",
+        "CB : le total entré sur Thaïs doit correspondre à celui du TPE. Lancer la télécollecte sur le TPE : rond bleu « LT » en haut à droite → Lancement TLC. Agrafer tout ensemble (tickets CB + télécollectes).",
+        "Sur Thaïs : bouton Clôture Z → onglet PDF → Impression, puis cliquer sur Clôture (bouton bleu en bas). À ranger dans la petite caisse avec la télécollecte."
+      ]
+    },
+    {
+      "id": "fiche-menage",
+      "theme": "Tâches du shift",
+      "titre": "Ménage",
+      "notes": "À compléter : où se trouve la fiche et comment la remettre à Angela.",
+      "groupes": [
+        {
+          "titre": "Quand : au shift après-midi, pour le lendemain",
+          "etapes": [
+            "Remplir la fiche d'Angela : arrivée, départ, recouche, nombre de personnes, configuration des lits.",
+            {
+              "texte": "Si tu le souhaites, t'aider de la matrice de Thaïs.",
+              "details": {
+                "titre": "Utiliser la matrice Thaïs",
+                "items": [
+                  "Cliquer sur l'onglet Ménage.",
+                  "Choisir la date en haut : cliquer 2 fois sur la date du lendemain (ex. 29/11/2026 → 29/11/2026).",
+                  "Cliquer sur la zone bleue : la matrice s'ouvre.",
+                  "Vérifier qu'elle est dans l'ordre numérique, puis recopier sur la fiche le nombre de personnes et la configuration des lits."
+                ]
+              }
+            },
+            "Attention : la mettre à jour en cas d'annulation ou de réservation de dernière minute."
+          ]
+        },
+        {
+          "titre": "Le tableau Excel : une ligne par chambre",
+          "etapes": [
+            "Colonne 1 : le numéro de la chambre.",
+            "Colonne 2 : arrivée, départ, départ + arrivée, ou recouche.",
+            "Le nombre de personnes et leur date d'arrivée.",
+            {
+              "texte": "L'organisation de la chambre, en code.",
+              "details": {
+                "titre": "Codes de l'organisation",
+                "items": [
+                  "D : un lit double.",
+                  "XX : deux lits simples.",
+                  "XXC : deux lits simples et un canapé.",
+                  "DC : un lit double et un canapé."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alarme-incendie",
+      "theme": "Situations particulières",
+      "titre": "Alarme incendie (SSI)",
+      "etapes": [
+        "Attendre 5 minutes.",
+        "Lire le problème sur l'écran du SSI et aller vérifier sur place.",
+        "Rassurer les clients.",
+        "Tout réarmer sur l'écran, portes coupe-feu comprises."
+      ]
+    }
+  ]
+}
