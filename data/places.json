@@ -1,0 +1,1919 @@
+[
+  {
+    "id": "maison-de-sante",
+    "nom": "Maison de santé",
+    "categorie": "urgences",
+    "adresse": "21 bis avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 13 33 30 12",
+    "horaires": "Tous les jours 9h-19h en saison",
+    "prix": "",
+    "description": "À l'entrée de la station : urgences médicales et traumatologiques sans rendez-vous, médecine générale sur rendez-vous (téléphone ou Doctolib), radiologie sur place.",
+    "conseil": "Hors horaires et la nuit, appeler le 15. Contact : medecins@msp2alpes.com.",
+    "lat": 45.017081,
+    "lng": 6.124692,
+    "a_verifier": false,
+    "geo": "adresse",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "h": [
+              [
+                "09:00",
+                "18:30"
+              ]
+            ]
+          },
+          {
+            "jours": [
+              7
+            ],
+            "h": [
+              [
+                "10:00",
+                "18:30"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pharmacie-du-glacier",
+    "nom": "Pharmacie du Glacier",
+    "categorie": "urgences",
+    "adresse": "80 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 21 37",
+    "horaires": "",
+    "prix": "",
+    "description": "La pharmacie de la station, sur l'avenue de la Muzelle.",
+    "conseil": "",
+    "lat": 45.011156,
+    "lng": 6.124446,
+    "a_verifier": true,
+    "a_verifier_note": "horaires d'hiver à demander à la pharmacie",
+    "geo": "adresse",
+    "horaires_hiver": null
+  },
+  {
+    "id": "parking-couvert-1800",
+    "nom": "Parking couvert 1800",
+    "categorie": "acces",
+    "adresse": "Les 2 Alpes 1800, 38860 Les Deux Alpes",
+    "telephone": "06 30 49 32 11",
+    "horaires": "",
+    "prix": "25 € la journée · 80 € la semaine",
+    "description": "",
+    "conseil": "PMR : gratuit",
+    "lat": 45.018813,
+    "lng": 6.129584,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "jandri-express",
+    "nom": "Jandri Express",
+    "categorie": "domaine",
+    "adresse": "Place des 2 Alpes, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "En continu jusqu'au 29 août 2027",
+    "prix": "",
+    "description": "Téléphérique qui monte à 3 200 m en moins de 20 minutes, puis funiculaire jusqu'au glacier à 3 400 m.",
+    "conseil": "Chiens acceptés gratuitement.",
+    "lat": 45.009891,
+    "lng": 6.124889,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "secteur-toura",
+    "nom": "Secteur Toura",
+    "categorie": "domaine",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Idéal pour les débutants et les familles, avec le snowpark à 2 600 m en hiver (déplacé à 3 200 m au printemps).",
+    "conseil": "",
+    "lat": 44.985826,
+    "lng": 6.178653,
+    "a_verifier": false,
+    "geo": "nom"
+  },
+  {
+    "id": "secteur-belle-etoile",
+    "nom": "Secteur Belle Étoile",
+    "categorie": "domaine",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Secteur débutants avec vertes, bleues et tapis roulant.",
+    "conseil": "On y monte par le télésiège Village 1800, le télémix Belle Étoile ou le télémix du Diable.",
+    "lat": 45.012219,
+    "lng": 6.135334,
+    "a_verifier": false,
+    "geo": "nom"
+  },
+  {
+    "id": "secteur-vallee-blanche",
+    "nom": "Secteur Vallée Blanche",
+    "categorie": "domaine",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Pistes faciles et ensoleillées le matin, et ski de nuit.",
+    "conseil": "À conseiller vers midi.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "secteur-diable-la-fee",
+    "nom": "Secteurs Diable et La Fée",
+    "categorie": "domaine",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Pour les bons skieurs, avec des noires engagées ; La Fée 5 est la plus difficile.",
+    "conseil": "Le Diable en fin d'après-midi, au soleil.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "secteur-glacier",
+    "nom": "Glacier",
+    "categorie": "domaine",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Bleues faciles entre 2 900 et 3 568 m sur le plus large glacier skiable d'Europe.",
+    "conseil": "Le matin, quand la neige est froide.",
+    "lat": 45.001846,
+    "lng": 6.2185,
+    "a_verifier": false,
+    "geo": "nom"
+  },
+  {
+    "id": "esf",
+    "nom": "ESF Les 2 Alpes",
+    "categorie": "ecoles",
+    "aussi": [
+      "enfants"
+    ],
+    "adresse": "Maison des 2 Alpes, 4 place des 2 Alpes, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 21 21",
+    "horaires": "",
+    "prix": "",
+    "description": "Cours collectifs et privés de ski, snowboard, télémark et handiski ; Piou-Piou Club de 3 à 5 ans, Babysnow dès 2 ans, cours avec repas dès 4 ans.",
+    "conseil": "Les élèves ne sont pas assurés par l'école : conseiller l'Assur'Glisse.",
+    "lat": 45.010072,
+    "lng": 6.125594,
+    "a_verifier": false,
+    "geo": "nom",
+    "meme_lieu_que": "office-de-tourisme",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "08:30",
+                "18:30"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "esi",
+    "nom": "ESI European Ski School",
+    "categorie": "ecoles",
+    "adresse": "102 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "École de ski sur l'avenue de la Muzelle.",
+    "conseil": "",
+    "lat": 45.007727,
+    "lng": 6.122265,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "sport-2000-la-skirie",
+    "nom": "Sport 2000 La Skirie",
+    "categorie": "ecoles",
+    "adresse": "70 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 24 01",
+    "horaires": "",
+    "prix": "",
+    "description": "Location de matériel de ski.",
+    "conseil": "",
+    "lat": 45.012482,
+    "lng": 6.124943,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "skimium-sport-emotion",
+    "nom": "Skimium Sport Emotion",
+    "categorie": "ecoles",
+    "adresse": "69 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "7j/7, 8h30-19h30",
+    "prix": "",
+    "description": "Location de matériel de ski, face à la place des 2 Alpes.",
+    "conseil": "",
+    "lat": 45.010517,
+    "lng": 6.123591,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "skiset-slide-planet",
+    "nom": "Skiset Slide Planet",
+    "categorie": "ecoles",
+    "adresse": "82 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Location de matériel de ski.",
+    "conseil": "",
+    "lat": 45.01072,
+    "lng": 6.124139,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "ski-extreme",
+    "nom": "Ski Extreme",
+    "categorie": "ecoles",
+    "adresse": "102 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Location de matériel de ski.",
+    "conseil": "",
+    "lat": 45.007727,
+    "lng": 6.122265,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "intersport-le-stellalpes",
+    "nom": "Intersport Le Stellalpes",
+    "categorie": "ecoles",
+    "adresse": "Avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Location de matériel de ski.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "la-troika",
+    "nom": "La Troïka",
+    "categorie": "restaurants",
+    "adresse": "2 100 m, secteur Vallée Blanche",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Restaurant d'altitude à 5 minutes du centre par la télécabine Super Venosc.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Restaurant d'altitude, sur les pistes"
+  },
+  {
+    "id": "le-diable-au-coeur",
+    "nom": "Le Diable au Cœur",
+    "categorie": "restaurants",
+    "adresse": "2 400 m, par le télésiège du Diable",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Cuisine raffinée et produits locaux, accessible aussi à pied.",
+    "conseil": "",
+    "lat": 44.997361,
+    "lng": 6.14773,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Restaurant d'altitude : cuisine raffinée, produits locaux"
+  },
+  {
+    "id": "chalet-la-toura",
+    "nom": "Chalet La Toura",
+    "categorie": "restaurants",
+    "adresse": "2 600 m, à côté de la gare intermédiaire du Jandri",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Restaurant d'altitude à côté de la gare intermédiaire du Jandri.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Restaurant d'altitude, sur les pistes"
+  },
+  {
+    "id": "le-3200",
+    "nom": "Le 3200",
+    "categorie": "restaurants",
+    "adresse": "Sommet du Jandri, 3 200 m",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Restaurant au sommet du Jandri, au pied du glacier.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Restaurant d'altitude, au pied du glacier"
+  },
+  {
+    "id": "le-ptit-polyte",
+    "nom": "Le P'tit Polyte",
+    "categorie": "restaurants",
+    "adresse": "Hôtel Chalet Mounier, 2 rue de la Chapelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 56 90",
+    "horaires": "Dîner du mardi au samedi, 19h45-21h",
+    "prix": "",
+    "description": "Restaurant gastronomique de l'Hôtel Chalet Mounier.",
+    "conseil": "Réservation conseillée. A perdu son étoile Michelin en 2026 : ne plus le présenter comme « étoilé ».",
+    "lat": 45.003672,
+    "lng": 6.120772,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Restaurant gastronomique"
+  },
+  {
+    "id": "restaurant-chalet-mounier",
+    "nom": "Le 1879 – La Table des Mounier",
+    "categorie": "restaurants",
+    "adresse": "Hôtel Chalet Mounier, 2 rue de la Chapelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 56 90",
+    "horaires": "Tous les soirs, du 11 décembre au 10 avril",
+    "prix": "",
+    "description": "Restaurant de l'Hôtel Chalet Mounier : menu unique du jour (entrée, plat, dessert), dès 65 €. Réservation obligatoire.",
+    "conseil": "Réservation obligatoire.",
+    "lat": 45.003636,
+    "lng": 6.120837,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Cuisine de chef : menu unique du jour, sur réservation"
+  },
+  {
+    "id": "la-vetrata",
+    "nom": "La Vetrata",
+    "categorie": "restaurants",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Pizzeria italienne historique, ouverte depuis les années 1980.",
+    "conseil": "",
+    "lat": 45.014,
+    "lng": 6.124879,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Pizzeria italienne"
+  },
+  {
+    "id": "la-grange",
+    "nom": "La Grange",
+    "categorie": "restaurants",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Fondues, raclettes et diots.",
+    "conseil": "",
+    "lat": 45.010776,
+    "lng": 6.125053,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Savoyard : fondues, raclettes, diots"
+  },
+  {
+    "id": "smithys-tavern",
+    "nom": "Smithy's Tavern",
+    "categorie": "restaurants",
+    "aussi": [
+      "bars"
+    ],
+    "adresse": "7 rue du Cairou, 38860 Les Deux Alpes",
+    "telephone": "04 76 11 36 79",
+    "horaires": "Restaurant 18h-23h, bar 21h-2h",
+    "prix": "",
+    "description": "Pub animé avec restaurant à l'étage : grillades, fajitas et burgers.",
+    "conseil": "Idéal avant une sortie : l'Avalanche est juste à côté.",
+    "lat": 45.005749,
+    "lng": 6.120736,
+    "a_verifier": false,
+    "geo": "nom",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-24",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "18:00",
+                "02:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "genre": "Pub-restaurant : grillades, fajitas, burgers"
+  },
+  {
+    "id": "le-pano-bar",
+    "nom": "Le Pano Bar",
+    "categorie": "bars",
+    "aussi": [
+      "restaurants"
+    ],
+    "adresse": "2 600 m",
+    "telephone": "",
+    "horaires": "Ferme avant les remontées",
+    "prix": "",
+    "description": "Après-ski en altitude avec DJ en terrasse et plats simples.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Bar d'après-ski en altitude, DJ en terrasse"
+  },
+  {
+    "id": "umbrella-bar",
+    "nom": "Umbrella Bar",
+    "categorie": "bars",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "Ferme en début de soirée",
+    "prix": "",
+    "description": "Bar d'après-ski.",
+    "conseil": "",
+    "lat": 45.008098,
+    "lng": 6.125368,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Bar d'après-ski"
+  },
+  {
+    "id": "polar-bear-pub",
+    "nom": "Polar Bear Pub",
+    "categorie": "bars",
+    "adresse": "104 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 48 22",
+    "horaires": "",
+    "prix": "",
+    "description": "Pub dans un chalet en bois, pour le début de soirée.",
+    "conseil": "",
+    "lat": 45.007265,
+    "lng": 6.121911,
+    "a_verifier": false,
+    "geo": "nom",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-24",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "17:00",
+                "01:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "genre": "Bar anglais"
+  },
+  {
+    "id": "ginette",
+    "nom": "Ginette",
+    "categorie": "bars",
+    "adresse": "Rond-point central, avenue de la Muzelle",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Bar pour le début de soirée, autour du rond-point central.",
+    "conseil": "",
+    "lat": 45.007829,
+    "lng": 6.122279,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Bar de début de soirée"
+  },
+  {
+    "id": "la-grotte-du-yeti",
+    "nom": "La Grotte du Yeti",
+    "categorie": "bars",
+    "adresse": "Place de l'Alpe de Venosc, 38860 Les Deux Alpes",
+    "telephone": "07 78 19 21 46",
+    "horaires": "",
+    "prix": "",
+    "description": "L'institution de la nuit, avec DJ et piste toujours pleine.",
+    "conseil": "",
+    "lat": 45.004022,
+    "lng": 6.122055,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Bar musical international, DJ"
+  },
+  {
+    "id": "the-secret",
+    "nom": "The Secret",
+    "categorie": "bars",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Pub animé.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Pub"
+  },
+  {
+    "id": "tribeca",
+    "nom": "TriBeCa",
+    "categorie": "restaurants",
+    "adresse": "8 route de Champamé, immeuble Le Cairn, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 58 53",
+    "horaires": "Salle 19h-22h, bar 17h-1h, du mardi au samedi",
+    "prix": "",
+    "description": "Bistrot-pizzeria : cuisine traditionnelle, cocottes, pizzas au feu de bois ; bar. Du mardi au samedi soir.",
+    "conseil": "",
+    "lat": 45.017113,
+    "lng": 6.126341,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Bistrot-pizzeria : cocottes, pizzas au feu de bois",
+    "horaires_hiver": [
+      {
+        "du": "2026-10-17",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "h": [
+              [
+                "19:00",
+                "22:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jukeboxx",
+    "nom": "Jukeboxx",
+    "categorie": "bars",
+    "adresse": "21 rue des Vikings, immeuble Le Signal, 38860 Les Deux Alpes",
+    "telephone": "06 42 20 28 47",
+    "horaires": "",
+    "prix": "",
+    "description": "Bar-pub : tapas, cocktails, DJ tous les soirs.",
+    "conseil": "",
+    "lat": 45.007201,
+    "lng": 6.122691,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Bar-pub : tapas, cocktails, DJ",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-13",
+        "au": "2027-05-31",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "16:00",
+                "02:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "red-frog",
+    "nom": "Red Frog",
+    "categorie": "bars",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Bar avec sport sur grand écran.",
+    "conseil": "",
+    "lat": 45.004738,
+    "lng": 6.121665,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Bar sportif : matchs sur grand écran"
+  },
+  {
+    "id": "smokey-joes",
+    "nom": "Smokey Joe's",
+    "categorie": "bars",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Bar avec sport sur grand écran.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Bar sportif : matchs sur grand écran"
+  },
+  {
+    "id": "l-avalanche",
+    "nom": "L'Avalanche",
+    "categorie": "bars",
+    "adresse": "5 rue du Cairou, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 52 44",
+    "horaires": "",
+    "prix": "",
+    "description": "Boîte de nuit.",
+    "conseil": "",
+    "lat": 45.0058491,
+    "lng": 6.1208962,
+    "a_verifier": false,
+    "geo": "adresse",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "00:00",
+                "05:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "genre": "Boîte de nuit"
+  },
+  {
+    "id": "la-rhumerie",
+    "nom": "La Rhumerie",
+    "categorie": "bars",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Bar original à la déco de pirates, plus de 30 ans d'existence.",
+    "conseil": "",
+    "lat": 45.008427,
+    "lng": 6.122011,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Bar à la déco de pirates"
+  },
+  {
+    "id": "the-boardroom",
+    "nom": "The Boardroom",
+    "categorie": "bars",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Le repaire des saisonniers et des moniteurs.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "genre": "Bar des saisonniers et des moniteurs"
+  },
+  {
+    "id": "glacier-pietons",
+    "nom": "Le glacier à 3 400 m, à pied",
+    "categorie": "activites",
+    "adresse": "Accès par le Jandri Express, place des 2 Alpes",
+    "telephone": "",
+    "horaires": "Activités en altitude fermées entre 15h30 et 16h",
+    "prix": "",
+    "description": "Jandri puis funiculaire, moins de 30 minutes pour monter sans skis.",
+    "conseil": "Dernière montée conseillée vers 14h.",
+    "lat": 45.009891,
+    "lng": 6.124889,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "grotte-de-glace",
+    "nom": "La grotte de glace",
+    "categorie": "activites",
+    "adresse": "Sous le glacier",
+    "telephone": "",
+    "horaires": "Dernière entrée vers 15h-15h30",
+    "prix": "",
+    "description": "200 m de tunnel sculpté sous le glacier.",
+    "conseil": "Billets aux caisses des remontées ou à l'entrée, en espèces ou carte.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "belvedere-des-ecrins",
+    "nom": "Le Belvédère des Écrins",
+    "categorie": "activites",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Passerelle panoramique au-dessus du vide, avec vue jusqu'au Mont Blanc par temps clair.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "cinema-le-slalom",
+    "nom": "Cinéma Le Slalom",
+    "categorie": "activites",
+    "adresse": "Rue de la Glisse, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 19 44",
+    "horaires": "",
+    "prix": "",
+    "description": "Le cinéma de la station, pour les jours de mauvais temps.",
+    "conseil": "Programme dans l'appli officielle Les 2 Alpes.",
+    "lat": 45.006614,
+    "lng": 6.122453,
+    "a_verifier": false,
+    "geo": "nom"
+  },
+  {
+    "id": "bowling-le-strike",
+    "nom": "Bowling Le Strike",
+    "categorie": "activites",
+    "adresse": "Place de Venosc, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 28 34",
+    "horaires": "17h-2h, plus tôt s'il fait mauvais",
+    "prix": "",
+    "description": "6 pistes de bowling, billard et jeux d'arcade.",
+    "conseil": "",
+    "lat": 45.003834,
+    "lng": 6.121494,
+    "a_verifier": true,
+    "a_verifier_note": "horaires",
+    "geo": "nom"
+  },
+  {
+    "id": "warriors-3600",
+    "nom": "Warrior's 3600",
+    "categorie": "activites",
+    "adresse": "Hameau de la Meije, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Laser game, mini-bowling et salle de jeux.",
+    "conseil": "",
+    "lat": 45.017013,
+    "lng": 6.130036,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "luge-alpette",
+    "nom": "Piste de luge de l'Alpette",
+    "categorie": "activites",
+    "aussi": [
+      "enfants"
+    ],
+    "adresse": "Rue du Grand Plan, au pied du télésiège de l'Alpette, à côté du téléski des Lutins",
+    "telephone": "",
+    "horaires": "Tous les jours du 19 décembre au 23 avril, selon l'enneigement",
+    "prix": "Gratuit",
+    "description": "Piste de luge réservée aux enfants, avec filets et protections. Sécurisée mais non surveillée : sous la responsabilité des parents.",
+    "conseil": "Casque vivement conseillé.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "luge-diable",
+    "nom": "Piste de luge du Diable",
+    "categorie": "activites",
+    "aussi": [
+      "enfants"
+    ],
+    "adresse": "Derrière le télémix du Diable",
+    "telephone": "",
+    "horaires": "Tout l'hiver, selon l'enneigement",
+    "prix": "Gratuit",
+    "description": "Piste de luge réservée aux enfants, avec filets et protections. Sécurisée mais non surveillée : sous la responsabilité des parents.",
+    "conseil": "Casque vivement conseillé.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": true,
+    "geo": null,
+    "a_verifier_note": "Emplacement exact à confirmer"
+  },
+  {
+    "id": "ski-de-nuit",
+    "nom": "Ski de nuit",
+    "categorie": "activites",
+    "adresse": "Pied du télémix Vallée Blanche",
+    "telephone": "",
+    "horaires": "Lundi et mercredi, du 21 décembre 2026 au 3 mars 2027, 17h-21h (17h15 à partir du 8 février)",
+    "prix": "Forfait valable le jour même",
+    "description": "Ski en nocturne sur le secteur Vallée Blanche.",
+    "conseil": "Piétons : dernière montée à 20h30, dernière descente en télécabine à 21h. Itinéraires piétons fermés la nuit.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "e-trott-rider",
+    "nom": "E-Trott-Rider",
+    "categorie": "activites",
+    "adresse": "Secteur Vallée Blanche",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Nouveauté : trottinette électrique tout-terrain sur neige, encadrée, dès 14 ans.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "piscine",
+    "nom": "Piscine",
+    "categorie": "activites",
+    "aussi": [
+      "enfants"
+    ],
+    "adresse": "Complexe de la Croisette, rue des Sagnes, 38860 Les Deux Alpes",
+    "telephone": "04 85 31 00 00",
+    "horaires": "Du 28 novembre au 2 mai, tous les jours 10h-19h30",
+    "prix": "",
+    "description": "Piscine du complexe de la Croisette.",
+    "conseil": "Dernière entrée 30 minutes avant la fermeture.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "texte": "Fermée temporairement",
+        "ferme": true
+      }
+    ]
+  },
+  {
+    "id": "patinoire",
+    "nom": "Patinoire",
+    "categorie": "activites",
+    "aussi": [
+      "enfants"
+    ],
+    "adresse": "Complexe de la Croisette, rue des Sagnes, 38860 Les Deux Alpes",
+    "telephone": "04 85 31 00 00",
+    "horaires": "Du 28 novembre au 15 avril. Lun, mar, jeu, ven et week-end 16h30-21h30, mercredi 14h-21h30. Hockey libre lundi et vendredi 11h-15h",
+    "prix": "",
+    "description": "Patinoire du complexe de la Croisette, avec cours collectifs d'une heure.",
+    "conseil": "Cours à réserver aux caisses.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-15",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              5
+            ],
+            "h": [
+              [
+                "12:30",
+                "14:00"
+              ],
+              [
+                "16:30",
+                "19:15"
+              ]
+            ]
+          },
+          {
+            "jours": [
+              2,
+              4
+            ],
+            "h": [
+              [
+                "12:30",
+                "19:15"
+              ]
+            ]
+          },
+          {
+            "jours": [
+              3
+            ],
+            "h": [
+              [
+                "12:30",
+                "14:00"
+              ],
+              [
+                "16:30",
+                "18:00"
+              ]
+            ]
+          },
+          {
+            "jours": [
+              6,
+              7
+            ],
+            "h": [
+              [
+                "10:00",
+                "19:15"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chamoi-spa",
+    "nom": "Chamoi'Spa",
+    "categorie": "activites",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "Du 27 novembre au 18 avril",
+    "prix": "À partir de 40 € pour 1h30",
+    "description": "Spa de la station.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "spa-chalet-mounier",
+    "nom": "Spa du Chalet Mounier",
+    "categorie": "activites",
+    "adresse": "Hôtel Chalet Mounier, 2 rue de la Chapelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "Du 11 décembre au 10 avril, tous les jours 10h-20h",
+    "prix": "Massage 20 min 65 €, 50 min 105 €, 80 min 160 €",
+    "description": "Spa et massages de l'Hôtel Chalet Mounier.",
+    "conseil": "",
+    "lat": 45.003672,
+    "lng": 6.120772,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "office-de-tourisme",
+    "nom": "Office de tourisme (Maison des 2 Alpes)",
+    "categorie": "services",
+    "adresse": "4 place des 2 Alpes, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 22 00",
+    "horaires": "28 nov-11 déc : 8h30-12h30 et 14h-18h. 12 déc-18 avr : 8h30-18h30 non-stop. 19-30 avr : 8h30-12h30 et 14h-18h. 1er-2 mai : 9h-12h30 et 14h-17h30",
+    "prix": "",
+    "description": "Bornes interactives, plans, météo à 3 jours, Wi-Fi gratuit et coin enfants.",
+    "conseil": "E-mail : info@les2alpes.com. Recommander l'appli officielle Les 2 Alpes.",
+    "lat": 45.010072,
+    "lng": 6.125594,
+    "a_verifier": false,
+    "geo": "nom",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2026-12-11",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "08:30",
+                "12:30"
+              ],
+              [
+                "14:00",
+                "18:00"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "du": "2026-12-12",
+        "au": "2027-04-18",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "08:30",
+                "18:30"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "du": "2027-04-19",
+        "au": "2027-04-30",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "08:30",
+                "12:30"
+              ],
+              [
+                "14:00",
+                "18:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "point-info-mont-de-lans",
+    "nom": "Point info Mont-de-Lans",
+    "categorie": "services",
+    "adresse": "Mont-de-Lans",
+    "telephone": "",
+    "horaires": "Du 19 décembre au 5 avril, samedi, dimanche et lundi, 9h-12h et 14h-18h",
+    "prix": "",
+    "description": "Point d'information de l'office de tourisme à Mont-de-Lans.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "bureau-venosc",
+    "nom": "Bureau d'information de Venosc village",
+    "categorie": "services",
+    "adresse": "Venosc village",
+    "telephone": "",
+    "horaires": "Vacances de Noël et de février : tous les jours 9h-12h30 et 14h-17h30. Hors vacances : fermé mercredi et jeudi",
+    "prix": "",
+    "description": "Bureau de l'office de tourisme au village de Venosc.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "carrefour-montagne",
+    "nom": "Carrefour Montagne",
+    "categorie": "services",
+    "adresse": "90 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 04 17",
+    "horaires": "Ouvre vers 7h",
+    "prix": "",
+    "description": "Supermarché de la station.",
+    "conseil": "",
+    "lat": 45.009216,
+    "lng": 6.123039,
+    "a_verifier": true,
+    "a_verifier_note": "horaires",
+    "geo": "adresse",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-30",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "h": [
+              [
+                "07:00",
+                "21:00"
+              ]
+            ]
+          },
+          {
+            "jours": [
+              7
+            ],
+            "h": [
+              [
+                "07:00",
+                "20:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-u",
+    "nom": "U Express",
+    "categorie": "services",
+    "adresse": "57 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 58 63",
+    "horaires": "",
+    "prix": "",
+    "description": "Supérette.",
+    "conseil": "",
+    "lat": 45.012652,
+    "lng": 6.124393,
+    "a_verifier": false,
+    "geo": "adresse",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "07:00",
+                "21:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spar-franco-alimentation",
+    "nom": "Spar Franco Alimentation",
+    "categorie": "services",
+    "adresse": "78 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 50 23",
+    "horaires": "",
+    "prix": "",
+    "description": "Supérette.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "casino-shop",
+    "nom": "Casino Shop",
+    "categorie": "services",
+    "adresse": "20 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 11 04 86",
+    "horaires": "",
+    "prix": "",
+    "description": "Supérette.",
+    "conseil": "",
+    "lat": 45.018387,
+    "lng": 6.124593,
+    "a_verifier": false,
+    "geo": "adresse"
+  },
+  {
+    "id": "sherpa",
+    "nom": "Sherpa",
+    "categorie": "services",
+    "adresse": "Rue de l'Irarde, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 05 34",
+    "horaires": "Jusqu'à 22h environ",
+    "prix": "",
+    "description": "Supérette ouverte tard.",
+    "conseil": "",
+    "lat": 45.006339,
+    "lng": 6.122367,
+    "a_verifier": true,
+    "a_verifier_note": "horaires",
+    "geo": "nom",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-30",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "08:00",
+                "20:30"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sherpa-1800",
+    "nom": "Sherpa 1800",
+    "categorie": "services",
+    "adresse": "3 hameau de la Meije, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 16 45",
+    "horaires": "",
+    "prix": "",
+    "description": "Boulangerie et alimentation, prêt d'appareils à raclette et à fondue, vente de chaînes et de luges.",
+    "conseil": "Très utile pour un client qui arrive sans chaînes.",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "horaires_hiver": [
+      {
+        "du": "2026-12-05",
+        "au": "2027-04-18",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "07:30",
+                "13:00"
+              ],
+              [
+                "16:00",
+                "20:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la-poste",
+    "nom": "Bureau de poste",
+    "categorie": "services",
+    "adresse": "48 avenue de la Muzelle (mairie), 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "Levée du courrier à 11h30 du lundi au vendredi",
+    "prix": "",
+    "description": "Bureau de poste au centre administratif (mairie), avec distributeur de billets.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null,
+    "horaires_hiver": [
+      {
+        "du": "2026-11-26",
+        "au": "2026-11-29",
+        "texte": "Fermé jusqu’au 29 novembre inclus",
+        "ferme": true
+      },
+      {
+        "du": "2026-11-30",
+        "au": "2027-04-30",
+        "lignes": [
+          {
+            "jours": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "h": [
+              [
+                "09:00",
+                "12:30"
+              ]
+            ]
+          },
+          {
+            "jours": [
+              6
+            ],
+            "h": [
+              [
+                "09:00",
+                "12:00"
+              ]
+            ]
+          }
+        ],
+        "source": "https://localiser.laposte.fr/isere/mont-de-lans/les-deux-alpes-382530 (lu le 2026-11-30)"
+      }
+    ]
+  },
+  {
+    "id": "distributeur-societe-generale",
+    "nom": "Distributeur Société Générale",
+    "categorie": "services",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "24h/24",
+    "prix": "",
+    "description": "Distributeur de billets.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "station-service",
+    "nom": "Station-service Carbel",
+    "categorie": "services",
+    "adresse": "8 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "Libre-service 24h/24 et 7j/7",
+    "prix": "",
+    "description": "Carburant en libre-service, paiement par carte uniquement.",
+    "conseil": "",
+    "lat": 45.019182,
+    "lng": 6.124482,
+    "a_verifier": false,
+    "geo": "nom",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-30",
+        "h24": true,
+        "note": "Libre-service, carte bancaire uniquement"
+      }
+    ]
+  },
+  {
+    "id": "nanimal",
+    "nom": "Nanimal",
+    "categorie": "services",
+    "adresse": "",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Garde d'animaux et balades.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "id": "bonhomme-de-neige",
+    "nom": "Multi-accueil Le Bonhomme de Neige",
+    "categorie": "enfants",
+    "adresse": "21 rue des Sagnes, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 06 77",
+    "horaires": "Tous les jours, 8h30-17h30",
+    "prix": "De 41 à 84 € selon la formule",
+    "description": "Crèche municipale (multi-accueil) pour les enfants de 6 mois à 5 ans, au pied des pistes.",
+    "conseil": "Réserver avant le séjour par mail (multiaccueil@mairie2alpes.fr), confirmer 10 jours avant. 1 à 2 demi-journées d'adaptation, vaccins à jour (carnet à présenter).",
+    "lat": null,
+    "lng": null,
+    "a_verifier": false,
+    "geo": null
+  },
+  {
+    "aussi": [],
+    "adresse": "Rue du Grand Plan, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 62 62",
+    "horaires": "En saison, du lundi au vendredi 9h-12h et 14h-18h. Fermé samedi et dimanche",
+    "prix": "",
+    "description": "Gymnase (futsal, badminton, volley, tennis, basket, mur d'escalade), amphithéâtre de 364 places, spectacles et événements toute l'année.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "geo": "",
+    "a_verifier": false,
+    "a_verifier_note": "",
+    "id": "palais-des-sports",
+    "nom": "Palais des Sports",
+    "categorie": "activites",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-30",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "h": [
+              [
+                "09:00",
+                "12:00"
+              ],
+              [
+                "14:00",
+                "18:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "aussi": [],
+    "adresse": "8 Hameau de la Meije, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 27 60",
+    "horaires": "",
+    "prix": "",
+    "description": "Hôtel-restaurant 3 étoiles aux 2 Alpes 1800. reservation@hotel-turan.com",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "geo": "",
+    "a_verifier": false,
+    "a_verifier_note": "",
+    "id": "hotel-turan",
+    "nom": "Hôtel Turan",
+    "categorie": "services",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "texte": "Ouvert tout l’hiver, jusqu’au 2 mai"
+      }
+    ]
+  },
+  {
+    "aussi": [],
+    "adresse": "48 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 24 24",
+    "horaires": "Du lundi au vendredi, 8h30-12h et 14h-17h",
+    "prix": "",
+    "description": "Mairie centrale. Police municipale dans le même bâtiment.",
+    "conseil": "",
+    "lat": null,
+    "lng": null,
+    "geo": "",
+    "a_verifier": false,
+    "a_verifier_note": "",
+    "id": "mairie",
+    "nom": "Mairie des Deux Alpes",
+    "categorie": "services",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-04-30",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "h": [
+              [
+                "08:30",
+                "12:00"
+              ],
+              [
+                "14:00",
+                "17:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "aussi": [],
+    "adresse": "85 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 80 35 72",
+    "horaires": "",
+    "prix": "",
+    "description": "Fondues et raclettes.",
+    "conseil": "",
+    "lat": 45.0091052,
+    "lng": 6.12231,
+    "geo": "adresse",
+    "a_verifier": false,
+    "a_verifier_note": "",
+    "id": "le-trappeur",
+    "nom": "Le Trappeur",
+    "categorie": "restaurants",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "12:00",
+                "14:30"
+              ],
+              [
+                "19:00",
+                "23:30"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "genre": "Savoyard : fondues, raclettes"
+  },
+  {
+    "aussi": [],
+    "adresse": "89 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "07 65 28 70 44",
+    "horaires": "",
+    "prix": "",
+    "description": "Cuisine lyonnaise et savoyarde.",
+    "conseil": "",
+    "lat": 45.0083485,
+    "lng": 6.1219607,
+    "geo": "adresse",
+    "a_verifier": false,
+    "a_verifier_note": "",
+    "id": "bouchon-des-alpes",
+    "nom": "Le Bouchon des Alpes",
+    "categorie": "restaurants",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-03-31",
+        "texte": "Tous les jours, midi et soir"
+      }
+    ],
+    "genre": "Cuisine lyonnaise et savoyarde"
+  },
+  {
+    "id": "jm-sports",
+    "nom": "JM Sports",
+    "categorie": "ecoles",
+    "aussi": [],
+    "adresse": "Grande Place, Les 2 Alpes 1800, 38860 Les Deux Alpes",
+    "telephone": "04 76 11 01 02",
+    "horaires": "",
+    "prix": "",
+    "description": "Magasin de sport et location de ski, à côté du Turan.",
+    "remise": [
+      {
+        "taux": "-20 %",
+        "quand": "Vacances scolaires"
+      },
+      {
+        "taux": "-30 %",
+        "quand": "Hors vacances scolaires"
+      }
+    ],
+    "conseil": "",
+    "lat": 45.018603,
+    "lng": 6.1298816,
+    "geo": "adresse",
+    "a_verifier": false,
+    "a_verifier_note": "",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "08:45",
+                "19:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "le-mazot",
+    "nom": "Le Mazot",
+    "categorie": "restaurants",
+    "adresse": "Hameau de la Meije, 7 place des Arcades, Village 1800, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 03 06",
+    "horaires": "12h-22h non-stop pendant les vacances scolaires ; après-ski 16h-18h",
+    "prix": "",
+    "description": "Spécialités montagnardes, burgers et galettes maison ; goûter d'après-ski (gaufres, crêpes, vin chaud).",
+    "conseil": "",
+    "lat": 45.017746,
+    "lng": 6.129868,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Montagnard : burgers, galettes, crêpes"
+  },
+  {
+    "id": "monsieur-k",
+    "nom": "Monsieur K",
+    "categorie": "restaurants",
+    "adresse": "1 rue de l'Irarde, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Restaurant festif : cuisine généreuse à partager, puis bar-lounge. Tous les jours 18h-2h.",
+    "conseil": "",
+    "lat": 45.006309,
+    "lng": 6.122645,
+    "a_verifier": false,
+    "geo": "nom",
+    "genre": "Cuisine généreuse à partager, puis bar-lounge"
+  },
+  {
+    "id": "taverne-du-brichon",
+    "nom": "La Taverne du Brichon",
+    "categorie": "restaurants",
+    "adresse": "18 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "06 08 71 50 82",
+    "horaires": "",
+    "prix": "",
+    "description": "Taverne de fromagers : fondue, raclette au lait cru, charcuterie, crozets. Réservation par téléphone uniquement.",
+    "conseil": "",
+    "lat": 45.018399,
+    "lng": 6.124592,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Fromager-affineur : fondue, raclette, crozets"
+  },
+  {
+    "id": "casa-nostra",
+    "nom": "Casa Nostra",
+    "categorie": "restaurants",
+    "adresse": "106 avenue de la Muzelle, 38860 Les Deux Alpes",
+    "telephone": "04 76 79 29 10",
+    "horaires": "",
+    "prix": "",
+    "description": "Cuisine créative et maison ; bar à tapas et cocktails.",
+    "conseil": "",
+    "lat": 45.007158,
+    "lng": 6.121869,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Cuisine créative maison, tapas"
+  },
+  {
+    "id": "le-studio",
+    "nom": "Le Studio",
+    "categorie": "bars",
+    "adresse": "Rue des Vikings, 38860 Les Deux Alpes",
+    "telephone": "",
+    "horaires": "",
+    "prix": "",
+    "description": "Boîte de nuit : DJ, soirées à thème. Tous les jours minuit-5h.",
+    "conseil": "",
+    "lat": 45.006524,
+    "lng": 6.122806,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Boîte de nuit",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-19",
+        "au": "2027-05-01",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "00:00",
+                "05:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "players-1800",
+    "nom": "Players 1800",
+    "categorie": "bars",
+    "adresse": "Place du Village 1800, Centre d'animation, 38860 Les Deux Alpes",
+    "telephone": "06 09 54 90 46",
+    "horaires": "",
+    "prix": "",
+    "description": "Bar à jeux : simulateurs de golf et de tir, lancer de haches, fléchettes, billard.",
+    "conseil": "",
+    "lat": 45.019338,
+    "lng": 6.129717,
+    "a_verifier": false,
+    "geo": "adresse",
+    "genre": "Bar à jeux : golf, tir, lancer de haches, fléchettes",
+    "horaires_hiver": [
+      {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "lignes": [
+          {
+            "jours": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "h": [
+              [
+                "16:00",
+                "02:00"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

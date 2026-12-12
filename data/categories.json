@@ -1,0 +1,21 @@
+[
+  {"id": "shifts", "partie": "Réception", "libelle": "Shifts", "couleur": "#0278B6", "icone": "calendar", "mise_en_page": "texte", "resume": "", "court": "Shifts", "sans_lieux": true},
+  {"id": "reparation", "partie": "Réception", "libelle": "Réparations", "couleur": "#793800", "icone": "info", "mise_en_page": "texte", "resume": "", "court": "Réparations", "sans_lieux": true},
+  {"id": "procedures", "partie": "Réception", "libelle": "Procédures", "couleur": "#03527D", "icone": "info", "mise_en_page": "texte", "resume": "", "court": "Procédures", "sans_lieux": true},
+  {"id": "faq", "partie": "Réception", "libelle": "Centre d'information", "couleur": "#108846", "icone": "question", "mise_en_page": "texte", "resume": "Les 20 questions du comptoir", "sans_accroche": true, "court": "Centre d'information"},
+  {"id": "plan", "partie": "Station", "libelle": "Plan de la station", "couleur": "#0278B6", "icone": "pin", "mise_en_page": "texte", "resume": "", "court": "Plan de la station"},
+  {"id": "pistes", "partie": "Station", "libelle": "Plan des pistes", "couleur": "#03527D", "icone": "mountain", "mise_en_page": "texte", "resume": "", "court": "Plan des pistes", "sans_lieux": true},
+  {"id": "evenements", "partie": "Station", "libelle": "Événements", "couleur": "#AF5504", "icone": "calendar", "mise_en_page": "texte", "resume": "", "sans_accroche": true, "cache": true, "dans": "faq"},
+  {"id": "menu", "partie": "Restaurant / Bar", "libelle": "Menus", "couleur": "#AF5504", "icone": "spark", "mise_en_page": "texte", "resume": "", "court": "Menus", "sans_lieux": true},
+  {"id": "fiche-menage", "partie": "Ménage", "libelle": "Fiche ménage", "couleur": "#0278B6", "icone": "info", "mise_en_page": "texte", "resume": "", "court": "Fiche ménage", "sans_lieux": true},
+  {"id": "objets-trouves", "partie": "Réception", "libelle": "Objets trouvés", "couleur": "#793800", "icone": "info", "mise_en_page": "texte", "resume": "", "court": "Objets trouvés", "sans_lieux": true, "cache": true, "dans": "procedures"},
+  {"id": "campagne", "partie": "Restaurant / Bar", "libelle": "Campagnes Noël / Nouvel An", "couleur": "#7E302D", "icone": "calendar", "mise_en_page": "texte", "resume": "", "court": "Campagnes Noël / Nouvel An", "sans_lieux": true},
+  {"id": "spa", "partie": "Réception", "libelle": "Spa", "couleur": "#684A09", "icone": "calendar", "mise_en_page": "texte", "resume": "", "court": "Spa", "sans_lieux": true, "cache": true, "dans": "shifts"},
+  {"id": "domaine", "partie": "Station", "libelle": "Forfaits", "couleur": "#6066C1", "icone": "mountain", "mise_en_page": "texte", "resume": "", "court": "Forfaits", "sans_lieux": true, "cache": true, "dans": "faq"},
+  {"id": "urgences", "partie": "Réception", "libelle": "Numéros", "couleur": "#B54A46", "icone": "cross", "mise_en_page": "texte", "resume": "", "court": "Numéros", "fiche": ["adresse", "horaires", "telephone"], "sans_lieux": true, "cache": true, "dans": "faq"},
+  {"id": "acces", "libelle": "Accès et parking", "couleur": "#03527D", "icone": "car", "mise_en_page": "texte", "resume": "", "court": "Parkings", "sans_accroche": true, "cache": true},
+  {"id": "ecoles", "libelle": "Écoles de ski et location", "couleur": "#03527D", "icone": "ski", "mise_en_page": "lieux", "resume": "ESF, ESI, location de matériel", "court": "Écoles et location", "cache": true},
+  {"id": "bars", "libelle": "Bars et vie nocturne", "couleur": "#6066C1", "icone": "glass", "mise_en_page": "lieux", "resume": "Pubs, après-ski, boîtes jusqu'à 5h", "court": "Bars", "cache": true},
+  {"id": "activites", "libelle": "Activités", "couleur": "#108846", "icone": "spark", "mise_en_page": "lieux", "resume": "Sans skis ou par mauvais temps", "court": "Activités", "cache": true},
+  {"id": "enfants", "libelle": "Enfants", "couleur": "#AE4974", "icone": "child", "mise_en_page": "lieux", "resume": "Garde dès 6 mois, ski dès 2 ans", "court": "Enfants", "cache": true}
+]

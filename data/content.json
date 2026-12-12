@@ -1,0 +1,2432 @@
+{
+  "saison": {
+    "debut": "2026-11-28",
+    "fin": "2027-05-02",
+    "libelle": "Hiver 2026-2027"
+  },
+  "carte": {
+    "centre": [
+      45.009891,
+      6.124889
+    ],
+    "centre_libelle": "Place des 2 Alpes",
+    "zoom": 15
+  },
+  "plans": [
+    {
+      "id": "station",
+      "titre": "Plan de la station",
+      "image": "img/plan-station-web.jpg?v=20261128c",
+      "grand": "img/plan-station.jpg?v=20261128c",
+      "legende": "Plan de la station, celui de la brochure de l'Office de tourisme (édition déc. 2024, la plus récente en ligne)",
+      "source": "https://reservation.les2alpes.com/plan-station-2-alpes.html",
+      "index": {
+        "groupes": [
+          {
+            "titre": "Ski",
+            "couleur": "#0278B6",
+            "rubrique": "img/legende/rubrique-ski.png",
+            "items": [
+              {
+                "icone": "img/legende/telecabine-v2.png",
+                "nom": "Télécabine",
+                "pos": [
+                  [
+                    5972,
+                    2069
+                  ],
+                  [
+                    4070,
+                    949
+                  ],
+                  [
+                    4532,
+                    2191
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4070,
+                      949
+                    ],
+                    "nom": "Jandri Express",
+                    "adresse": "Place des 2 Alpes",
+                    "marche": {
+                      "m": 1360,
+                      "min": 20
+                    }
+                  },
+                  {
+                    "pos": [
+                      4532,
+                      2191
+                    ],
+                    "nom": "Télécabine Super Venosc",
+                    "adresse": "Zone du Soleil",
+                    "marche": {
+                      "m": 2050,
+                      "min": 31
+                    }
+                  },
+                  {
+                    "pos": [
+                      5972,
+                      2069
+                    ],
+                    "nom": "Télécabine de Venosc",
+                    "adresse": "Alpe de Venosc, vers Venosc village",
+                    "marche": {
+                      "m": 2220,
+                      "min": 33
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/telesieges-v2.png",
+                "nom": "Télésièges",
+                "pos": [
+                  [
+                    2739,
+                    868
+                  ],
+                  [
+                    89,
+                    938
+                  ],
+                  [
+                    35,
+                    1290
+                  ],
+                  [
+                    5662,
+                    1061
+                  ],
+                  [
+                    861,
+                    1600
+                  ],
+                  [
+                    2035,
+                    1655
+                  ],
+                  [
+                    1683,
+                    360
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1683,
+                      360
+                    ],
+                    "nom": "Télésiège du Village",
+                    "adresse": "Zone 1800, place des Arcades",
+                    "marche": {
+                      "m": 120,
+                      "min": 2
+                    }
+                  },
+                  {
+                    "pos": [
+                      861,
+                      1600
+                    ],
+                    "nom": "Télésiège de la Côte",
+                    "adresse": "Avenue de la Muzelle, entrée de la station",
+                    "marche": {
+                      "m": 710,
+                      "min": 11
+                    }
+                  },
+                  {
+                    "pos": [
+                      2739,
+                      868
+                    ],
+                    "nom": "Télémix Belle Étoile",
+                    "adresse": "Au-dessus du Palais des Sports",
+                    "marche": {
+                      "m": 790,
+                      "min": 12
+                    }
+                  },
+                  {
+                    "pos": [
+                      35,
+                      1290
+                    ],
+                    "nom": "Télésiège de Mont-de-Lans Village",
+                    "adresse": "Entrée de la station, vers Mont-de-Lans",
+                    "marche": {
+                      "m": 900,
+                      "min": 14
+                    }
+                  },
+                  {
+                    "pos": [
+                      2035,
+                      1655
+                    ],
+                    "nom": "Télémix de Vallée Blanche",
+                    "adresse": "Près de l'Office de tourisme",
+                    "marche": {
+                      "m": 950,
+                      "min": 14
+                    }
+                  },
+                  {
+                    "pos": [
+                      89,
+                      938
+                    ],
+                    "nom": "Télésiège de la Petite Aiguille",
+                    "adresse": "Petit Plan",
+                    "marche": {
+                      "m": 1040,
+                      "min": 16
+                    }
+                  },
+                  {
+                    "pos": [
+                      5662,
+                      1061
+                    ],
+                    "nom": "Télémix du Diable",
+                    "adresse": "Alpe de Venosc",
+                    "marche": {
+                      "m": 2020,
+                      "min": 30
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/magasin-ski-v2.png",
+                "nom": "JM Sports",
+                "pos": [
+                  [
+                    1395,
+                    500
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1395,
+                      500
+                    ],
+                    "lieux": [
+                      "jm-sports"
+                    ],
+                    "marche": {
+                      "m": 130,
+                      "min": 2
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "titre": "Loisirs",
+            "couleur": "#B54A46",
+            "rubrique": "img/legende/rubrique-loisirs.png",
+            "suite": true,
+            "items": [
+              {
+                "nom": "Palais des Sports",
+                "pos": [
+                  [
+                    2936,
+                    1118
+                  ]
+                ],
+                "icone": "img/legende/sport-v2.png",
+                "entrees": [
+                  {
+                    "pos": [
+                      2936,
+                      1118
+                    ],
+                    "lieux": [
+                      "palais-des-sports"
+                    ],
+                    "marche": {
+                      "m": 1040,
+                      "min": 16
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/cinema-v2.png",
+                "nom": "Cinéma",
+                "pos": [
+                  [
+                    4823,
+                    1571
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4823,
+                      1571
+                    ],
+                    "lieux": [
+                      "cinema-le-slalom"
+                    ],
+                    "marche": {
+                      "m": 1820,
+                      "min": 27
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/piscine-v2.png",
+                "nom": "Piscine",
+                "pos": [
+                  [
+                    3614,
+                    1190
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3614,
+                      1190
+                    ],
+                    "lieux": [
+                      "piscine"
+                    ],
+                    "marche": {
+                      "m": 1230,
+                      "min": 18
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/patinoire-v2.png",
+                "nom": "Patinoire",
+                "pos": [
+                  [
+                    3681,
+                    1190
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3681,
+                      1190
+                    ],
+                    "lieux": [
+                      "patinoire"
+                    ],
+                    "marche": {
+                      "m": 1290,
+                      "min": 19
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "titre": "Enfants",
+            "couleur": "#AE4974",
+            "rubrique": "img/legende/rubrique-enfants.png",
+            "items": [
+              {
+                "icone": "img/legende/luge-v2.png",
+                "nom": "Luge de l'Alpette",
+                "pos": [
+                  [
+                    3600,
+                    1010
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3600,
+                      1010
+                    ],
+                    "lieux": [
+                      "luge-alpette"
+                    ],
+                    "marche": {
+                      "m": 1170,
+                      "min": 18
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/luge-v2.png",
+                "nom": "Luge du Diable",
+                "pos": [
+                  [
+                    5720,
+                    1230
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      5720,
+                      1230
+                    ],
+                    "lieux": [
+                      "luge-diable"
+                    ],
+                    "marche": {
+                      "m": 2080,
+                      "min": 31
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/creche-v2.png",
+                "nom": "Crèche Bonhomme de Neige",
+                "pos": [
+                  [
+                    3265,
+                    1100
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3265,
+                      1100
+                    ],
+                    "lieux": [
+                      "bonhomme-de-neige"
+                    ],
+                    "marche": {
+                      "m": 1090,
+                      "min": 16
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/esf-v2.png",
+                "nom": "ESF",
+                "pos": [
+                  [
+                    3904,
+                    1185
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3904,
+                      1185
+                    ],
+                    "lieux": [
+                      "esf"
+                    ],
+                    "marche": {
+                      "m": 1310,
+                      "min": 20
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "titre": "Santé",
+            "couleur": "#108846",
+            "rubrique": "img/legende/rubrique-sante.png",
+            "items": [
+              {
+                "icone": "img/legende/medical-v2.png",
+                "nom": "Cabinet médical",
+                "pos": [
+                  [
+                    1768,
+                    1279
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1768,
+                      1279
+                    ],
+                    "lieux": [
+                      "maison-de-sante"
+                    ],
+                    "marche": {
+                      "m": 740,
+                      "min": 11
+                    }
+                  }
+                ],
+                "couleur": "#108846"
+              },
+              {
+                "icone": "img/legende/pharmacie-v2.png",
+                "nom": "Pharmacie",
+                "pos": [
+                  [
+                    3596,
+                    1353
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3596,
+                      1353
+                    ],
+                    "lieux": [
+                      "pharmacie-du-glacier"
+                    ],
+                    "marche": {
+                      "m": 1210,
+                      "min": 18
+                    }
+                  }
+                ],
+                "couleur": "#108846"
+              }
+            ]
+          },
+          {
+            "titre": "Services",
+            "couleur": "#AF5504",
+            "rubrique": "img/legende/rubrique-services.png",
+            "items": [
+              {
+                "icone": "img/legende/office-v2.png",
+                "nom": "Office de tourisme",
+                "pos": [
+                  [
+                    1734,
+                    1200
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1734,
+                      1200
+                    ],
+                    "lieux": [
+                      "office-de-tourisme"
+                    ],
+                    "marche": {
+                      "m": 680,
+                      "min": 10
+                    }
+                  }
+                ],
+                "couleur": "#AF5504"
+              },
+              {
+                "nom": "Poste, Mairie, Police",
+                "pos": [
+                  [
+                    2919,
+                    1231
+                  ]
+                ],
+                "icone": "img/legende/mairie-v2.png",
+                "entrees": [
+                  {
+                    "pos": [
+                      2919,
+                      1231
+                    ],
+                    "lieux": [
+                      "la-poste",
+                      "mairie"
+                    ],
+                    "marche": {
+                      "m": 1070,
+                      "min": 16
+                    }
+                  }
+                ],
+                "couleur": "#AF5504"
+              },
+              {
+                "icone": "img/legende/distributeurs-v2.png",
+                "nom": "Distributeurs",
+                "pos": [
+                  [
+                    5452,
+                    1685
+                  ],
+                  [
+                    3671,
+                    1260
+                  ],
+                  [
+                    3197,
+                    1264
+                  ],
+                  [
+                    4201,
+                    1581
+                  ],
+                  [
+                    3018,
+                    1277
+                  ],
+                  [
+                    3666,
+                    1356
+                  ],
+                  [
+                    1888,
+                    1197
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1888,
+                      1197
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 650,
+                      "min": 10
+                    }
+                  },
+                  {
+                    "pos": [
+                      3018,
+                      1277
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 1110,
+                      "min": 17
+                    }
+                  },
+                  {
+                    "pos": [
+                      3197,
+                      1264
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 1180,
+                      "min": 18
+                    }
+                  },
+                  {
+                    "pos": [
+                      3671,
+                      1260
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 1290,
+                      "min": 19
+                    }
+                  },
+                  {
+                    "pos": [
+                      3666,
+                      1356
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 1350,
+                      "min": 20
+                    }
+                  },
+                  {
+                    "pos": [
+                      4201,
+                      1581
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 1540,
+                      "min": 23
+                    }
+                  },
+                  {
+                    "pos": [
+                      5452,
+                      1685
+                    ],
+                    "nom": "Distributeur",
+                    "marche": {
+                      "m": 2040,
+                      "min": 31
+                    }
+                  }
+                ],
+                "couleur": "#AF5504"
+              }
+            ],
+            "suite": true
+          },
+          {
+            "titre": "Hôtels",
+            "couleur": "#0278B6",
+            "rubrique": "img/legende/rubrique-hotels.png",
+            "items": [
+              {
+                "nom": "Turan",
+                "pos": [
+                  [
+                    1594,
+                    480
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1594,
+                      480
+                    ],
+                    "lieux": [
+                      "hotel-turan"
+                    ]
+                  }
+                ],
+                "icone": "img/legende/maison-v2.png"
+              },
+              {
+                "nom": "Belambra 1800",
+                "pos": [
+                  [
+                    1224,
+                    402
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1224,
+                      402
+                    ],
+                    "nom": "Belambra 1800",
+                    "adresse": "1 promenade des Écrins",
+                    "marche": {
+                      "m": 230,
+                      "min": 3
+                    },
+                    "horaires": "Ouvert du 12 décembre au 17 avril",
+                    "telephone": "04 76 11 11 30"
+                  }
+                ],
+                "icone": "img/legende/maison-v2.png"
+              }
+            ]
+          },
+          {
+            "titre": "Magasins",
+            "couleur": "#A97F05",
+            "rubrique": "img/legende/rubrique-magasins.png",
+            "items": [
+              {
+                "icone": "img/legende/magasin-v2.png",
+                "nom": "Casino Shop",
+                "pos": [
+                  [
+                    1517,
+                    1228
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1517,
+                      1228
+                    ],
+                    "lieux": [
+                      "casino-shop"
+                    ],
+                    "marche": {
+                      "m": 530,
+                      "min": 8
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/magasin-v2.png",
+                "nom": "U Express",
+                "pos": [
+                  [
+                    3075,
+                    1215
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      3075,
+                      1215
+                    ],
+                    "lieux": [
+                      "course-u"
+                    ],
+                    "marche": {
+                      "m": 1120,
+                      "min": 17
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/magasin-v2.png",
+                "nom": "Carrefour Montagne",
+                "pos": [
+                  [
+                    4062,
+                    1352
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4062,
+                      1352
+                    ],
+                    "lieux": [
+                      "carrefour-montagne"
+                    ],
+                    "marche": {
+                      "m": 1450,
+                      "min": 22
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/magasin-v2.png",
+                "nom": "Sherpa",
+                "pos": [
+                  [
+                    5000,
+                    1600
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      5000,
+                      1600
+                    ],
+                    "lieux": [
+                      "sherpa"
+                    ],
+                    "marche": {
+                      "m": 1900,
+                      "min": 28
+                    }
+                  }
+                ]
+              }
+            ],
+            "suite": true
+          },
+          {
+            "titre": "Voiture",
+            "couleur": "#6066C1",
+            "rubrique": "img/legende/rubrique-voiture.png",
+            "items": [
+              {
+                "icone": "img/legende/bornes-v2.png",
+                "nom": "Bornes électriques",
+                "pos": [
+                  [
+                    1769,
+                    1129
+                  ],
+                  [
+                    5403,
+                    1647
+                  ],
+                  [
+                    3532,
+                    1354
+                  ],
+                  [
+                    3832,
+                    1330
+                  ],
+                  [
+                    2958,
+                    1276
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1769,
+                      1129
+                    ],
+                    "nom": "Borne électrique",
+                    "adresse": "Entrée de la station, au Point I",
+                    "marche": {
+                      "m": 580,
+                      "min": 9
+                    }
+                  },
+                  {
+                    "pos": [
+                      2958,
+                      1276
+                    ],
+                    "nom": "Borne électrique",
+                    "adresse": "Devant la mairie",
+                    "marche": {
+                      "m": 1090,
+                      "min": 16
+                    }
+                  },
+                  {
+                    "pos": [
+                      3532,
+                      1354
+                    ],
+                    "nom": "Borne électrique",
+                    "marche": {
+                      "m": 1300,
+                      "min": 20
+                    }
+                  },
+                  {
+                    "pos": [
+                      3832,
+                      1330
+                    ],
+                    "nom": "Borne électrique",
+                    "adresse": "Devant l'Office de tourisme, place des 2 Alpes",
+                    "marche": {
+                      "m": 1390,
+                      "min": 21
+                    }
+                  },
+                  {
+                    "pos": [
+                      5403,
+                      1647
+                    ],
+                    "nom": "Borne électrique",
+                    "adresse": "Place de Venosc, devant Le Grain de Sel",
+                    "marche": {
+                      "m": 1980,
+                      "min": 30
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/station-service-v2.png",
+                "nom": "Station-service",
+                "pos": [
+                  [
+                    1314,
+                    1283
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1314,
+                      1283
+                    ],
+                    "lieux": [
+                      "station-service"
+                    ],
+                    "marche": {
+                      "m": 540,
+                      "min": 8
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/parking-v2.png",
+                "nom": "Parking couvert 1800",
+                "pos": [
+                  [
+                    1648,
+                    522
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1648,
+                      522
+                    ],
+                    "lieux": [
+                      "parking-couvert-1800"
+                    ],
+                    "marche": {
+                      "m": 80,
+                      "min": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "titre": "Navettes",
+            "couleur": "#424E5E",
+            "rubrique": "img/legende/rubrique-navettes.png",
+            "items": [
+              {
+                "n": 7,
+                "nom": "Arrêt Village 1800",
+                "case": "L2·3·5",
+                "pos": [
+                  [
+                    1102,
+                    534
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1102,
+                      534
+                    ],
+                    "nom": "Arrêt Village 1800",
+                    "marche": {
+                      "m": 220,
+                      "min": 3
+                    },
+                    "navette": {
+                      "decalage": 0,
+                      "trajet": 13
+                    }
+                  }
+                ],
+                "couleur": "#424E5E"
+              }
+            ],
+            "suite": true
+          },
+          {
+            "titre": "Restaurants",
+            "couleur": "#AF5504",
+            "rubrique": "img/legende/rubrique-restaurants.png",
+            "items": [
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "Le Trappeur",
+                "pos": [
+                  [
+                    4089,
+                    1516
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4089,
+                      1516
+                    ],
+                    "lieux": [
+                      "le-trappeur"
+                    ],
+                    "marche": {
+                      "m": 1530,
+                      "min": 23
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "Le Bouchon des Alpes",
+                "pos": [
+                  [
+                    4363,
+                    1633
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4363,
+                      1633
+                    ],
+                    "lieux": [
+                      "bouchon-des-alpes"
+                    ],
+                    "marche": {
+                      "m": 1620,
+                      "min": 24
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "Le Mazot",
+                "pos": [
+                  [
+                    1860,
+                    495
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1860,
+                      495
+                    ],
+                    "lieux": [
+                      "le-mazot"
+                    ],
+                    "marche": {
+                      "m": 250,
+                      "min": 4
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "Monsieur K",
+                "pos": [
+                  [
+                    4920,
+                    1585
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4920,
+                      1585
+                    ],
+                    "lieux": [
+                      "monsieur-k"
+                    ],
+                    "marche": {
+                      "m": 1870,
+                      "min": 28
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "La Taverne du Brichon",
+                "pos": [
+                  [
+                    1520,
+                    1295
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1520,
+                      1295
+                    ],
+                    "lieux": [
+                      "taverne-du-brichon"
+                    ],
+                    "marche": {
+                      "m": 530,
+                      "min": 8
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "TriBeCa",
+                "pos": [
+                  [
+                    1960,
+                    942
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1960,
+                      942
+                    ],
+                    "lieux": [
+                      "tribeca"
+                    ],
+                    "marche": {
+                      "m": 560,
+                      "min": 8
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "Casa Nostra",
+                "pos": [
+                  [
+                    4670,
+                    1690
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4670,
+                      1690
+                    ],
+                    "lieux": [
+                      "casa-nostra"
+                    ],
+                    "marche": {
+                      "m": 1710,
+                      "min": 26
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/restaurant-v2.png",
+                "nom": "Chalet Mounier",
+                "pos": [
+                  [
+                    5800,
+                    1970
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      5800,
+                      1970
+                    ],
+                    "lieux": [
+                      "restaurant-chalet-mounier"
+                    ],
+                    "marche": {
+                      "m": 2170,
+                      "min": 33
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "titre": "Bars",
+            "couleur": "#AE4974",
+            "rubrique": "img/legende/rubrique-bars.png",
+            "items": [
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "La Grotte du Yeti",
+                "pos": [
+                  [
+                    5640,
+                    1702
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      5640,
+                      1702
+                    ],
+                    "lieux": [
+                      "la-grotte-du-yeti"
+                    ],
+                    "marche": {
+                      "m": 2100,
+                      "min": 31
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "Polar Bear Pub",
+                "pos": [
+                  [
+                    4721,
+                    1627
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4721,
+                      1627
+                    ],
+                    "lieux": [
+                      "polar-bear-pub"
+                    ],
+                    "marche": {
+                      "m": 1830,
+                      "min": 27
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "Smithy's Tavern",
+                "pos": [
+                  [
+                    4978,
+                    1965
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4978,
+                      1965
+                    ],
+                    "lieux": [
+                      "smithys-tavern"
+                    ],
+                    "marche": {
+                      "m": 1890,
+                      "min": 28
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "L'Avalanche",
+                "pos": [
+                  [
+                    5046,
+                    1962
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      5046,
+                      1962
+                    ],
+                    "lieux": [
+                      "l-avalanche"
+                    ],
+                    "marche": {
+                      "m": 1910,
+                      "min": 29
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "Jukeboxx",
+                "pos": [
+                  [
+                    4754,
+                    1476
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4754,
+                      1476
+                    ],
+                    "lieux": [
+                      "jukeboxx"
+                    ],
+                    "marche": {
+                      "m": 1720,
+                      "min": 26
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "Le Studio",
+                "pos": [
+                  [
+                    4936,
+                    1480
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      4936,
+                      1480
+                    ],
+                    "lieux": [
+                      "le-studio"
+                    ],
+                    "marche": {
+                      "m": 1790,
+                      "min": 27
+                    }
+                  }
+                ]
+              },
+              {
+                "icone": "img/legende/bar-v2.png",
+                "nom": "Players 1800",
+                "pos": [
+                  [
+                    1578,
+                    377
+                  ]
+                ],
+                "entrees": [
+                  {
+                    "pos": [
+                      1578,
+                      377
+                    ],
+                    "lieux": [
+                      "players-1800"
+                    ],
+                    "marche": {
+                      "m": 80,
+                      "min": 1
+                    }
+                  }
+                ]
+              }
+            ],
+            "suite": true
+          }
+        ]
+      },
+      "sans_legende": true,
+      "w": 6297,
+      "h": 2401,
+      "vue": {
+        "cx": 2814,
+        "cy": 858,
+        "largeur": 3892
+      }
+    },
+    {
+      "id": "pistes",
+      "titre": "Plan des pistes",
+      "image": "img/plan-des-pistes-2027-web.jpg",
+      "grand": "img/plan-des-pistes-2027.jpg",
+      "legende": "Plan des pistes hiver 2026-2027",
+      "source": "https://www.skipass-2alpes.com/fr/resort-maps",
+      "w": 3599,
+      "h": 6000,
+      "sans_legende": true,
+      "entier": true
+    }
+  ],
+  "essentiel": [
+    {
+      "label": "Altitude",
+      "valeur": "1 650 m",
+      "detail": "Glacier jusqu'à 3 600 m, environ 2 300 m de dénivelé"
+    },
+    {
+      "label": "Saison d'hiver",
+      "valeur": "28 nov. → 2 mai",
+      "detail": "2026-2027"
+    }
+  ],
+  "essentiel_reperes": [
+    "L'artère principale : l'avenue de la Muzelle, environ 2 km, avec commerces, bars et restaurants.",
+    "Cœur de station : la place des 2 Alpes, départ du Jandri Express vers le glacier.",
+    "À recommander : l'appli officielle Les 2 Alpes (iOS et Android) : pistes et remontées ouvertes en direct, webcams, météo, état des routes, navettes, agenda et programme du cinéma."
+  ],
+  "urgences": [
+    {
+      "label": "SAMU",
+      "numero": "15"
+    },
+    {
+      "label": "Pompiers",
+      "numero": "18"
+    },
+    {
+      "label": "Gendarmerie",
+      "numero": "17"
+    },
+    {
+      "label": "Police municipale",
+      "numero": "06 88 05 50 50"
+    },
+    {
+      "label": "Pharmacie de garde",
+      "numero": "3237"
+    }
+  ],
+  "pages": {
+    "urgences": {
+      "intro": "",
+      "sections": []
+    },
+    "acces": {
+      "intro": "",
+      "sections": [
+        {
+          "titre": "Se garer",
+          "avec_lieux": true,
+          "items": []
+        }
+      ]
+    },
+    "navettes": {
+      "lignes": [
+        {
+          "numero": "1",
+          "nom": "Les 2 Alpes Express"
+        },
+        {
+          "numero": "2",
+          "nom": "1800 Jandri"
+        },
+        {
+          "numero": "3",
+          "nom": "1800 Belle Étoile"
+        },
+        {
+          "numero": "4",
+          "nom": "Zone du Soleil"
+        },
+        {
+          "numero": "5",
+          "nom": "Navette de nuit"
+        },
+        {
+          "numero": "6",
+          "nom": "Navette de nuit"
+        },
+        {
+          "numero": "7",
+          "nom": "Mont-de-Lans"
+        },
+        {
+          "numero": "8",
+          "nom": "Venosc et vallée du Vénéon"
+        }
+      ],
+      "sections": [],
+      "turan": {
+        "du": "2026-11-28",
+        "au": "2027-05-02",
+        "descendre": {
+          "titre": "Descendre au centre",
+          "depuis": "Arrêt Village 1800 (3 min à pied du Turan). Le même bus passe à La Meije 5 min avant.",
+          "arrivee": "Place des 2 Alpes en 13 min (arrêt Maison du Tourisme – Jandri)",
+          "horaires": [
+            "07:12",
+            "07:42",
+            "07:57",
+            "08:12",
+            "08:27",
+            "08:42",
+            "08:57",
+            "09:12",
+            "09:19",
+            "09:27",
+            "09:42",
+            "09:57",
+            "10:04",
+            "10:12",
+            "10:42",
+            "10:57",
+            "11:12",
+            "11:27",
+            "11:42",
+            "11:57",
+            "12:12",
+            "12:27",
+            "12:42",
+            "12:57",
+            "13:12",
+            "13:27",
+            "13:42",
+            "13:57",
+            "14:12",
+            "14:42",
+            "15:12",
+            "15:42",
+            "15:57",
+            "16:04",
+            "16:12",
+            "16:27",
+            "16:39",
+            "16:42",
+            "16:57",
+            "17:12",
+            "17:14",
+            "17:27",
+            "17:42",
+            "17:49",
+            "17:57",
+            "18:12",
+            "18:24",
+            "18:27",
+            "18:42",
+            "19:12",
+            "19:42",
+            "20:12",
+            "20:42",
+            "21:12",
+            "21:42",
+            "22:12",
+            "22:42",
+            "23:12"
+          ]
+        },
+        "note": "Gratuit, tous les jours. Après 19h : navette de nuit (ligne 5). Faire signe au conducteur.",
+        "source": "https://www.mairie2alpes.fr/mon-quotidien/transport-et-stationnement/navettes-gratuites/"
+      }
+    },
+    "domaine": {
+      "sections": [],
+      "forfaits": {
+        "source": "https://www.skipass-2alpes.com/fr/tarifs",
+        "colonnes": [
+          "Bambin|1-4 ans",
+          "Enfant|5-12 ans",
+          "Junior|13-18 ans",
+          "Adulte|19-64 ans",
+          "Sénior|65-71 ans",
+          "Grand sénior|72 ans et +"
+        ],
+        "lignes": [
+          "1 jour",
+          "2 jours",
+          "3 jours",
+          "6 jours",
+          "7 jours"
+        ],
+        "periodes": [
+          {
+            "du": "2026-11-28",
+            "au": "2026-12-04",
+            "prix": [
+              [
+                0,
+                43.5,
+                51,
+                54.5,
+                51,
+                18.5
+              ],
+              [
+                0,
+                87,
+                102,
+                109,
+                102,
+                33
+              ],
+              [
+                0,
+                130.5,
+                153,
+                163.5,
+                153,
+                48.5
+              ],
+              [
+                0,
+                213,
+                266.5,
+                266.5,
+                249,
+                85.5
+              ],
+              [
+                0,
+                248.5,
+                310.5,
+                310.5,
+                290.5,
+                97
+              ]
+            ]
+          },
+          {
+            "du": "2026-12-05",
+            "au": "2026-12-18",
+            "prix": [
+              [
+                0,
+                46.5,
+                54,
+                58,
+                54.5,
+                19.5
+              ],
+              [
+                0,
+                93,
+                108,
+                116,
+                109,
+                35.5
+              ],
+              [
+                0,
+                139.5,
+                162,
+                174,
+                163.5,
+                51.5
+              ],
+              [
+                0,
+                226.5,
+                283,
+                283,
+                265,
+                91
+              ],
+              [
+                0,
+                264,
+                330,
+                330,
+                308.5,
+                103
+              ]
+            ]
+          },
+          {
+            "du": "2026-12-19",
+            "au": "2027-04-09",
+            "prix": [
+              [
+                0,
+                54.5,
+                63.5,
+                68,
+                64,
+                23
+              ],
+              [
+                0,
+                109,
+                127,
+                136,
+                128,
+                41.5
+              ],
+              [
+                0,
+                163.5,
+                190.5,
+                204,
+                192,
+                60.5
+              ],
+              [
+                0,
+                266.5,
+                333,
+                333,
+                311.5,
+                107
+              ],
+              [
+                0,
+                310.5,
+                388,
+                388,
+                363,
+                121
+              ]
+            ]
+          },
+          {
+            "du": "2027-04-10",
+            "au": "2027-05-02",
+            "prix": [
+              [
+                0,
+                46.5,
+                54,
+                58,
+                54.5,
+                19.5
+              ],
+              [
+                0,
+                93,
+                108,
+                116,
+                109,
+                35.5
+              ],
+              [
+                0,
+                139.5,
+                162,
+                174,
+                163.5,
+                51.5
+              ],
+              [
+                0,
+                226.5,
+                283,
+                283,
+                265,
+                91
+              ],
+              [
+                0,
+                264,
+                330,
+                330,
+                308.5,
+                103
+              ]
+            ]
+          }
+        ],
+        "note": "Gratuit pour les 1-4 ans. Jours consécutifs. En ligne sur skipass-2alpes.com ou aux caisses des remontées, assurance Assur'Glisse en option."
+      }
+    },
+    "ecoles": {
+      "intro": "Toutes les locations sont sur l'avenue de la Muzelle.",
+      "sections": []
+    },
+    "restaurants": {
+      "intro": "En altitude du plus bas au plus haut, puis en station.",
+      "sections": []
+    },
+    "bars": {
+      "intro": "Tout se passe sur l'avenue de la Muzelle. Les bars ferment vers 2h, une ou deux boîtes restent ouvertes jusqu'à 4h ou 5h.",
+      "sections": [
+        {
+          "titre": "Le parcours type",
+          "items": [
+            "Début de soirée, autour du rond-point central : le Polar Bear Pub et Ginette.",
+            "Plus tard, vers le télésiège du Diable : rue des Vikings et place de Venosc, avec La Grotte du Yeti.",
+            "Pour finir : l'Avalanche, juste à côté du Smithy's."
+          ]
+        }
+      ]
+    },
+    "activites": {
+      "intro": "Glacier à pied, grotte de glace, piscine, patinoire, ski de nuit…",
+      "sections": [
+        {
+          "titre": "Aussi",
+          "items": [
+            "Raquettes, parapente en tandem, chiens de traîneau, balade en traîneau à cheval, spa, et le village de Venosc en télécabine."
+          ]
+        }
+      ]
+    },
+    "services": {
+      "intro": "Supérettes, poste, argent, carburant, office de tourisme.",
+      "sections": [
+        {
+          "titre": "À savoir",
+          "items": [
+            "Aucun garage automobile en station : La Grave ou Le Bourg-d'Oisans, à 30 minutes environ."
+          ]
+        },
+        {
+          "titre": "Chiens",
+          "items": [
+            "Gratuits au Jandri, au funiculaire, dans les télécabines de Venosc et Super Venosc et dans les télémix du Diable, de Belle Étoile et de la Vallée Blanche.",
+            "Interdits dans le Parc national des Écrins. Garde d'animaux et balades : Nanimal."
+          ]
+        }
+      ]
+    },
+    "enfants": {
+      "intro": "Garde dès 6 mois, cours de ski dès 2 ans.",
+      "sections": [
+        {
+          "titre": "Baby-sitters référencés par l'office",
+          "items": [
+            "2alpes Baby Care.",
+            "Ann'sitter.",
+            "Christine Boulinguez.",
+            "La mairie renvoie aussi vers aide-au-top.fr."
+          ]
+        }
+      ]
+    },
+    "fiche-menage": {
+      "intro": "Page à compléter : le contenu de la fiche ménage arrive bientôt.",
+      "sections": []
+    }
+  },
+  "evenements": [
+    {
+      "id": "maitres-chiens",
+      "titre": "Formation des maîtres-chiens d'avalanche",
+      "debut": null,
+      "fin": "2026-12-04",
+      "date_label": "Jusqu'au 4 décembre 2026",
+      "description": "21e session nationale de l'ANENA, du 23 novembre au 4 décembre : des maîtres-chiens s'entraînent sur le domaine à retrouver des victimes d'avalanche avant leur brevet.",
+      "couleur": "#0278B6"
+    },
+    {
+      "id": "rise-festival",
+      "titre": "Rise Festival, 12e édition",
+      "debut": "2026-12-05",
+      "fin": "2026-12-12",
+      "date_label": "5 au 12 décembre 2026",
+      "description": "Le plus grand festival de ski indépendant au monde : ski le jour, musique électro le soir, avec notamment Sub Focus en tête d'affiche. Réservé aux plus de 18 ans.",
+      "couleur": "#6066C1"
+    },
+    {
+      "id": "80-ans",
+      "titre": "La station fête ses 80 ans",
+      "debut": "2026-12-22",
+      "fin": "2026-12-22",
+      "date_label": "Mardi 22 décembre 2026, dès 18h",
+      "description": "Place des 2 Alpes : discours du maire, fanfare, sculpture de glace, vin chaud et chocolat chaud offerts, puis spectacle de drones et feu d'artifice sur la piste des Lutins à 19h.",
+      "couleur": "#AF5504",
+      "a_verifier": true,
+      "a_verifier_note": "programme non retrouvé sur le site de l'Office de tourisme"
+    },
+    {
+      "id": "fetes-fin-annee",
+      "titre": "Fêtes de fin d'année",
+      "debut": "2026-12-20",
+      "fin": "2026-12-31",
+      "tri": "2026-12-20",
+      "date_label": "Du 20 au 31 décembre 2026",
+      "description": "Marché de Noël les 20 et 21 décembre dès 16h, place des 2 Alpes. Ski Show les 24 et 31 décembre dès 18h30, piste des Lutins. Parade du Père Noël le 25 décembre à 16h30, avenue de la Muzelle. Magic Plaza le 29 décembre.",
+      "couleur": "#B54A46"
+    },
+    {
+      "id": "lumieres-muzelle",
+      "titre": "Les Lumières de la Muzelle, 14e édition",
+      "debut": "2027-01-16",
+      "fin": "2027-01-16",
+      "date_label": "16 janvier 2027",
+      "description": "Trail nocturne sur neige : près de 2 000 coureurs (1 926 en 2026) partent au coucher du soleil, puis redescendent à la frontale par les pistes enneigées.",
+      "couleur": "#A97F05",
+      "a_verifier": true,
+      "a_verifier_note": "numéro d'édition et distances à confirmer"
+    },
+    {
+      "id": "marion-rolland-cup",
+      "titre": "Tout Schuss Cup, 11e édition",
+      "debut": "2027-01-23",
+      "fin": "2027-01-24",
+      "date_label": "23 et 24 janvier 2027",
+      "description": "Compétitions de ski cross pour les enfants licenciés de moins de 10 et 12 ans, sur le secteur de la Toura. Places limitées, licence FFS obligatoire.",
+      "couleur": "#AE4974"
+    },
+    {
+      "id": "ares-ride",
+      "titre": "Arès Ride, la plus longue course de ski au monde",
+      "debut": "2027-04-10",
+      "fin": "2027-04-10",
+      "date_label": "Samedi 10 avril 2027",
+      "description": "13,5 km et 1 750 m de descente, de 3 400 à 1 650 m, sur pistes fermées au coucher du soleil (départ à 18h). Catégories chrono et loisir, dès 12 ans. Fan zone et DJ à 2 600 m.",
+      "couleur": "#108846"
+    },
+    {
+      "id": "comedy-festival",
+      "titre": "Festival 2 L'Humour, 2e édition",
+      "debut": null,
+      "fin": null,
+      "tri": "2027-04-30",
+      "date_label": "2027, dates à confirmer",
+      "description": "Plusieurs jours de stand-up aux 2 Alpes, avec des têtes d'affiche, des jeunes talents et des figures montantes de l'humour. Dates encore à confirmer.",
+      "a_verifier": true,
+      "a_verifier_note": "date",
+      "couleur": "#AF5504"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Se garer",
+      "r": "Parking couvert 1800, à côté de l'hôtel. Gratuit pour les PMR. Véhicule de 2 m de haut ou plus : niveau -3, à la place des livraisons (il ne passe pas au -1).",
+      "tableau": [
+        [
+          "Journée",
+          "25 €"
+        ],
+        [
+          "Semaine",
+          "80 €"
+        ]
+      ],
+      "categorie": "acces"
+    },
+    {
+      "q": "Chaînes",
+      "r": "Pneus hiver ou chaînes obligatoires du 1er novembre au 31 mars. Chaîner en bas de la montée. Oubliées : en vente au Sherpa 1800 (dès le 5 décembre ; avant, Sherpa de Venosc, 10 place de Venosc).",
+      "categorie": "acces",
+      "lieu": "sherpa-1800"
+    },
+    {
+      "q": "Panne",
+      "r": "Pas de garage en station. Garages à La Grave ou au Bourg-d'Oisans, à 30 min.",
+      "categorie": "acces"
+    },
+    {
+      "q": "Gare et aéroport",
+      "r": "Bus depuis la gare routière de Grenoble (1h37 environ), ou taxi sur réservation.",
+      "categorie": "acces"
+    },
+    {
+      "q": "Pied des pistes",
+      "r": "Navettes gratuites tous les jours, 8 lignes. Départ du Jandri : place des 2 Alpes.",
+      "categorie": "navettes"
+    },
+    {
+      "q": "Le soir",
+      "r": "Lignes 5 et 6 (lignes de nuit).",
+      "categorie": "navettes"
+    },
+    {
+      "q": "Forfait",
+      "r": "Achat sur skipass-2alpes.com ou aux caisses.",
+      "tableau": [
+        [
+          "Adulte, 1 jour",
+          "≈ 68 €"
+        ],
+        [
+          "Adulte, 6 jours",
+          "≈ 333 €"
+        ]
+      ],
+      "categorie": "domaine"
+    },
+    {
+      "q": "Glacier à pied",
+      "r": "Jandri puis funiculaire jusqu'à 3 400 m. Funiculaire fermé entre 15h30 et 16h15 selon la période : monter tôt.",
+      "categorie": "activites",
+      "lieu": "glacier-pietons"
+    },
+    {
+      "q": "Manger sur les pistes",
+      "r": "La Troïka (2 100 m), Le Diable au Cœur (2 400 m), Chalet La Toura (2 600 m), Le 3200 au pied du glacier.",
+      "categorie": "restaurants"
+    },
+    {
+      "q": "Resto du soir",
+      "r": "Gastronomique : Le P'tit Polyte, sur réservation, du mardi au samedi. Savoyard : La Grange. Pizza : La Vetrata.",
+      "categorie": "restaurants"
+    },
+    {
+      "q": "Sortir",
+      "r": "Pour commencer : Polar Bear Pub ou Smithy's. Pour finir : La Grotte du Yeti ou l'Avalanche.",
+      "categorie": "bars"
+    },
+    {
+      "q": "Malade ou blessé",
+      "r": "Maison de santé, 21 bis avenue de la Muzelle, sans rendez-vous : lundi au samedi 9h-18h30, dimanche 10h-18h30. Nuit ou urgence vitale : le 15.",
+      "categorie": "urgences",
+      "lieu": "maison-de-sante"
+    },
+    {
+      "q": "Pharmacie",
+      "r": "Pharmacie du Glacier, 80 avenue de la Muzelle. De garde : 3237.",
+      "categorie": "urgences",
+      "lieu": "pharmacie-du-glacier"
+    },
+    {
+      "q": "Retirer de l'argent",
+      "r": "Poste du centre ou distributeur Société Générale, 24h/24.",
+      "categorie": "services"
+    },
+    {
+      "q": "Mauvais temps",
+      "r": "Piscine (10h-19h30), patinoire, cinéma Le Slalom, bowling Le Strike, laser game Warrior's 3600.",
+      "categorie": "activites"
+    },
+    {
+      "q": "Garde de bébé",
+      "r": "Le Bonhomme de Neige dès 6 mois, ou un baby-sitter référencé par l'office.",
+      "categorie": "enfants",
+      "lieu": "bonhomme-de-neige"
+    },
+    {
+      "q": "Cours de ski",
+      "r": "ESF, 04 76 79 21 21. Piou-Piou Club de 3 à 5 ans, cours collectifs dès 6 ans. Prévoir une assurance : Assur'Glisse aux caisses.",
+      "categorie": "ecoles",
+      "lieu": "esf"
+    },
+    {
+      "q": "Ski de nuit",
+      "r": "Lundi et mercredi, 17h-21h, du 21 décembre au 3 mars, secteur Vallée Blanche.",
+      "categorie": "activites",
+      "lieu": "ski-de-nuit"
+    },
+    {
+      "q": "Chien",
+      "r": "Gratuit dans le Jandri, le funiculaire et les principales télécabines. Interdit dans le Parc des Écrins.",
+      "categorie": "activites"
+    },
+    {
+      "q": "Chat à l'hôtel",
+      "r": "Accepté dans sa caisse de transport, jamais dans les parties communes.",
+      "categorie": "services"
+    }
+  ],
+  "a_verifier_prioritaires": [
+    "Horaires exacts des supérettes.",
+    "Nombre officiel de km de pistes et de remontées.",
+    "Numéros de la pharmacie et de la police municipale.",
+    "Lien entre le trail nocturne et Les Lumières de la Muzelle.",
+    "Téléphones et horaires des restaurants de station."
+  ],
+  "recherche_synonymes": {
+    "creche": [
+      "multi-accueil",
+      "garde",
+      "bebe",
+      "baby-sitter"
+    ],
+    "garderie": [
+      "multi-accueil",
+      "garde"
+    ],
+    "nounou": [
+      "baby-sitter",
+      "multi-accueil"
+    ],
+    "babysitter": [
+      "baby-sitter"
+    ],
+    "medecin": [
+      "maison de sante",
+      "medecine"
+    ],
+    "docteur": [
+      "maison de sante",
+      "medecine"
+    ],
+    "hopital": [
+      "maison de sante",
+      "urgences"
+    ],
+    "blesse": [
+      "maison de sante",
+      "urgences",
+      "secours"
+    ],
+    "malade": [
+      "maison de sante",
+      "pharmacie"
+    ],
+    "radio": [
+      "radiologie"
+    ],
+    "dents": [
+      "dentiste"
+    ],
+    "flics": [
+      "gendarmerie",
+      "police"
+    ],
+    "samu": [
+      "urgence vitale"
+    ],
+    "atm": [
+      "distributeur"
+    ],
+    "dab": [
+      "distributeur"
+    ],
+    "argent": [
+      "distributeur",
+      "billets"
+    ],
+    "banque": [
+      "distributeur"
+    ],
+    "essence": [
+      "station-service",
+      "carburant"
+    ],
+    "gasoil": [
+      "station-service",
+      "carburant"
+    ],
+    "diesel": [
+      "station-service",
+      "carburant"
+    ],
+    "garagiste": [
+      "garage"
+    ],
+    "panne": [
+      "garage"
+    ],
+    "depanneuse": [
+      "garage"
+    ],
+    "supermarche": [
+      "carrefour",
+      "superette",
+      "supermarche"
+    ],
+    "courses": [
+      "superette",
+      "supermarche",
+      "alimentation"
+    ],
+    "epicerie": [
+      "superette",
+      "alimentation"
+    ],
+    "pain": [
+      "boulangerie"
+    ],
+    "skipass": [
+      "forfait"
+    ],
+    "pass": [
+      "forfait"
+    ],
+    "prix": [
+      "tarif",
+      "forfait"
+    ],
+    "boite": [
+      "boite de nuit"
+    ],
+    "discotheque": [
+      "boite de nuit"
+    ],
+    "club": [
+      "boite de nuit"
+    ],
+    "pub": [
+      "pub",
+      "bar"
+    ],
+    "foot": [
+      "sport sur grand ecran"
+    ],
+    "match": [
+      "sport sur grand ecran"
+    ],
+    "rugby": [
+      "sport sur grand ecran"
+    ],
+    "pizza": [
+      "pizzeria"
+    ],
+    "fondue": [
+      "fondues"
+    ],
+    "raclette": [
+      "raclettes"
+    ],
+    "gastronomique": [
+      "gastronomique",
+      "raffinee"
+    ],
+    "etoile": [
+      "etoile michelin"
+    ],
+    "massage": [
+      "massages",
+      "spa"
+    ],
+    "bus": [
+      "navette",
+      "bus"
+    ],
+    "navette": [
+      "navettes",
+      "ligne"
+    ],
+    "nuit": [
+      "nuit",
+      "nocturne"
+    ],
+    "train": [
+      "gare",
+      "train"
+    ],
+    "gare": [
+      "gare",
+      "train"
+    ],
+    "avion": [
+      "aeroport"
+    ],
+    "aeroport": [
+      "aeroports"
+    ],
+    "chaines": [
+      "chaines",
+      "pneus hiver"
+    ],
+    "pneus": [
+      "pneus hiver",
+      "chaines"
+    ],
+    "parking": [
+      "parking",
+      "stationnement"
+    ],
+    "handicape": [
+      "pmr",
+      "handiski"
+    ],
+    "chien": [
+      "chiens",
+      "animaux"
+    ],
+    "wifi": [
+      "wi fi"
+    ],
+    "piscine": [
+      "piscine"
+    ],
+    "patin": [
+      "patinoire"
+    ],
+    "luge": [
+      "luge"
+    ],
+    "pluie": [
+      "mauvais temps"
+    ],
+    "mauvais": [
+      "mauvais temps"
+    ],
+    "cinema": [
+      "cinema",
+      "slalom"
+    ],
+    "telepherique": [
+      "jandri"
+    ],
+    "meteo": [
+      "meteo"
+    ],
+    "office": [
+      "office de tourisme"
+    ],
+    "info": [
+      "office de tourisme",
+      "point info"
+    ],
+    "taxi": [
+      "taxis",
+      "taxi"
+    ],
+    "location": [
+      "location"
+    ],
+    "skis": [
+      "location",
+      "ski"
+    ],
+    "cours": [
+      "ecole",
+      "cours",
+      "esf"
+    ],
+    "moniteur": [
+      "esf",
+      "ecole",
+      "moniteurs"
+    ]
+  },
+  "taxis": {
+    "numeros": [
+      {
+        "label": "2 Alpes Taxis",
+        "numero": "06 09 44 44 44"
+      },
+      {
+        "label": "Taxis Trans'Oisans",
+        "numero": "06 71 93 46 22"
+      }
+    ]
+  },
+  "infos": {
+    "horaires": [
+      {
+        "label": "Check-in",
+        "prix": "15h"
+      },
+      {
+        "label": "Check-out",
+        "prix": "10h"
+      },
+      {
+        "label": "Petit-déjeuner",
+        "prix": "7h – 10h"
+      },
+      {
+        "label": "Restaurant",
+        "prix": "19h – 21h"
+      },
+      {
+        "label": "Bar",
+        "prix": "17h – 2h"
+      },
+      {
+        "label": "Spa",
+        "prix": "14h – 22h"
+      }
+    ],
+    "prix": [
+      {
+        "label": "Petit-déjeuner",
+        "prix": "Compris"
+      },
+      {
+        "label": "Petit-déjeuner (client externe)",
+        "prix": "14 €"
+      },
+      {
+        "label": "Demi-pension",
+        "prix": "29 €"
+      },
+      {
+        "label": "Garantie bancaire",
+        "prix": "300 €"
+      },
+      {
+        "label": "Skipass",
+        "prix": "2 €"
+      },
+      {
+        "label": "Spa",
+        "prix": "70 €"
+      },
+      {
+        "label": "Spa (client externe)",
+        "prix": "90 €"
+      },
+      {
+        "label": "Coupe de champagne (spa)",
+        "prix": "11 € / personne"
+      },
+      {
+        "label": "Canapé",
+        "prix": "450 €, négociable à 400 €"
+      }
+    ]
+  }
+}
