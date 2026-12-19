@@ -1,0 +1,1577 @@
+{
+  "intro": "",
+  "procedures": [
+    {
+      "id": "check-in",
+      "theme": "Arrivées et départs",
+      "titre": "Check-in · 15h",
+      "etapes": [
+        {
+          "titre": "Accueil",
+          "lignes": [
+            {
+              "verbe": "Souhaiter la",
+              "pastille": "bienvenue",
+              "note": "puis demander le nom du client"
+            }
+          ]
+        },
+        {
+          "titre": "Séjour",
+          "lignes": [
+            {
+              "verbe": "Confirmer le",
+              "pastille": "nombre de personnes"
+            },
+            {
+              "verbe": "Confirmer la",
+              "pastille": "durée du séjour"
+            },
+            {
+              "verbe": "Confirmer la",
+              "pastille": "formule",
+              "note": "rappeler que le petit-déjeuner est compris ; sans demi-pension, la proposer"
+            },
+            {
+              "verbe": "En demi-pension, faire choisir le",
+              "pastille": "service du dîner",
+              "note": "1er service 19h ou 19h30, 2e service 20h30 ; le noter en commentaire, onglet RESTO"
+            },
+            {
+              "verbe": "Demander les",
+              "pastille": "restrictions alimentaires",
+              "note": "notamment le gluten"
+            }
+          ]
+        },
+        {
+          "titre": "Coordonnées",
+          "lignes": [
+            {
+              "verbe": "Faire vérifier l'",
+              "pastille": "e-mail et le téléphone"
+            },
+            {
+              "verbe": "Saisir l'",
+              "pastille": "e-mail dans Thaïs",
+              "note": "une fois la fiche papier complétée"
+            }
+          ]
+        },
+        {
+          "titre": "Garantie",
+          "lignes": [
+            {
+              "verbe": "Prendre la",
+              "pastille": "garantie bancaire",
+              "note": "300 €, PLBS"
+            },
+            {
+              "verbe": "Proposer le",
+              "pastille": "ticket client",
+              "note": "garder le ticket commerçant, avec le n° de chambre écrit dessus"
+            }
+          ],
+          "lien": "cloture-plbs"
+        },
+        {
+          "titre": "Facture",
+          "lignes": [
+            {
+              "verbe": "Demander si le client veut une",
+              "pastille": "facture"
+            }
+          ],
+          "lien": "facture"
+        },
+        {
+          "titre": "Encaissement",
+          "lignes": [
+            {
+              "verbe": "Encaisser le",
+              "pastille": "reste",
+              "note": "CB au TPE, espèces ou chèques ANCV papier"
+            },
+            {
+              "verbe": "Proposer le",
+              "pastille": "ticket client",
+              "note": "garder le ticket commerçant, avec le n° de chambre écrit dessus"
+            }
+          ]
+        },
+        {
+          "titre": "Infos à donner",
+          "lignes": [
+            {
+              "verbe": "Remettre les",
+              "pastille": "cartes-clés"
+            },
+            {
+              "verbe": "Donner les",
+              "pastille": "horaires",
+              "note": "petit-déjeuner 7h–10h, dîner dès 19h, dernier service 21h, bar 17h–2h"
+            },
+            {
+              "verbe": "Demander si le client a besoin de la",
+              "pastille": "ski room",
+              "note": "expliquer comment choisir le code du casier"
+            }
+          ]
+        },
+        {
+          "titre": "Thaïs",
+          "lignes": [
+            {
+              "verbe": "Dans",
+              "pastille": "facturation",
+              "note": "tout sélectionner, vérifier les montants, puis « encaissé »"
+            }
+          ]
+        },
+        {
+          "titre": "Classer",
+          "lignes": [
+            {
+              "verbe": "Ranger dans le",
+              "pastille": "classeur",
+              "note": "la fiche client et la facture PLBS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check-out",
+      "theme": "Arrivées et départs",
+      "titre": "Check-out · 10h",
+      "etapes": [
+        {
+          "titre": "Solde",
+          "lignes": [
+            {
+              "verbe": "Vérifier le",
+              "pastille": "solde",
+              "note": "faire payer le reste"
+            }
+          ]
+        },
+        {
+          "titre": "Facture",
+          "lignes": [
+            {
+              "verbe": "Demander si le client veut une",
+              "pastille": "facture"
+            }
+          ],
+          "lien": "facture"
+        },
+        {
+          "titre": "Thaïs",
+          "lignes": [
+            {
+              "verbe": "Cocher la case pour sélectionner toute la",
+              "pastille": "facture",
+              "note": "puis « le client s'oppose » ; le bon de commande peut être imprimé"
+            }
+          ]
+        },
+        {
+          "titre": "Cartes",
+          "lignes": [
+            {
+              "verbe": "Récupérer les",
+              "pastille": "cartes de chambre"
+            }
+          ]
+        },
+        {
+          "titre": "Ménage",
+          "lignes": [
+            {
+              "verbe": "Envoyer le",
+              "pastille": "n° de chambre libérée",
+              "note": "dans le groupe ménage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurant-bar",
+      "theme": "Hôtel",
+      "titre": "Restaurant et bar",
+      "etapes": [
+        {
+          "titre": "Menu de la semaine",
+          "lignes": [
+            {
+              "verbe": "Il change le",
+              "pastille": "mercredi, vendredi et samedi"
+            },
+            {
+              "verbe": "Le tenir à jour dans une info",
+              "pastille": "« Consigne »",
+              "note": "dans les Shifts, en attendant l'ardoise"
+            }
+          ]
+        },
+        {
+          "titre": "Demi-pension réglée au restaurant",
+          "lignes": [
+            {
+              "verbe": "La retirer de la",
+              "pastille": "facture de l'hôtel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ouverture-spa",
+      "theme": "Hôtel",
+      "titre": "Spa",
+      "etapes": [
+        {
+          "titre": "Réserver un créneau",
+          "lignes": [
+            {
+              "verbe": "Vérifier que le créneau évite le",
+              "pastille": "ménage du spa"
+            },
+            {
+              "verbe": "Ajouter la",
+              "pastille": "ligne des soins",
+              "note": "dans Thaïs"
+            },
+            {
+              "verbe": "Paiement reçu :",
+              "pastille": "confirmer la réservation",
+              "note": "comme une réservation d'hôtel, et activer l'envoi du mail au client"
+            },
+            {
+              "verbe": "Réservation par téléphone ou mail : transférer le",
+              "pastille": "produit spa",
+              "note": "il s'affiche dans « Service » sur Thaïs : le transférer sur la chambre du client"
+            }
+          ]
+        },
+        {
+          "titre": "Ouvrir : tout allumer",
+          "lignes": [
+            {
+              "verbe": "Allumer le spa",
+              "pastille": "1 h 30 avant le premier client"
+            },
+            {
+              "verbe": "Allumer le",
+              "pastille": "hammam et le sauna"
+            },
+            {
+              "verbe": "Retirer la",
+              "pastille": "capote du jacuzzi",
+              "note": "la ranger en salle de séminaire"
+            },
+            {
+              "verbe": "Disposer les",
+              "pastille": "serviettes et bouteilles d'eau"
+            },
+            {
+              "verbe": "Après une vidange, vérifier la",
+              "pastille": "température du jacuzzi",
+              "note": "le lendemain matin, avant les premières séances"
+            }
+          ]
+        },
+        {
+          "titre": "Pendant les séances",
+          "lignes": [
+            {
+              "verbe": "Suivre le",
+              "pastille": "planning des créneaux",
+              "note": "une alarme à l'heure de fin de chaque séance"
+            },
+            {
+              "verbe": "Après chaque séance,",
+              "pastille": "ranger",
+              "note": "passer la raclette, serviettes utilisées à la machine, bouteilles d'eau jetées ; préparer la prochaine séance"
+            },
+            {
+              "verbe": "Champagne :",
+              "pastille": "11 € la coupe",
+              "note": "prévenir le bar quand le client est au spa"
+            }
+          ]
+        },
+        {
+          "titre": "Fermer : tout nettoyer",
+          "lignes": [
+            {
+              "verbe": "Éteindre le",
+              "pastille": "hammam et le sauna"
+            },
+            {
+              "verbe": "Remettre la",
+              "pastille": "capote du jacuzzi"
+            },
+            {
+              "verbe": "Lancer la",
+              "pastille": "machine à laver",
+              "note": "puis le sèche-linge"
+            },
+            {
+              "verbe": "Ranger les",
+              "pastille": "serviettes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alarme-incendie",
+      "theme": "Hôtel",
+      "titre": "Alarme incendie",
+      "etapes": [
+        {
+          "titre": "Attendre",
+          "lignes": [
+            {
+              "verbe": "Attendre",
+              "pastille": "5 minutes"
+            }
+          ]
+        },
+        {
+          "titre": "Vérifier",
+          "lignes": [
+            {
+              "verbe": "Lire le problème sur l'",
+              "pastille": "écran du SSI",
+              "note": "puis aller voir sur place"
+            }
+          ]
+        },
+        {
+          "titre": "Rassurer",
+          "lignes": [
+            {
+              "verbe": "Rassurer les",
+              "pastille": "clients"
+            }
+          ]
+        },
+        {
+          "titre": "Réarmer",
+          "lignes": [
+            {
+              "verbe": "Tout réarmer sur l'",
+              "pastille": "écran",
+              "note": "portes coupe-feu comprises"
+            },
+            {
+              "verbe": "Sur la centrale SSI, au bureau :",
+              "pastille": "« Réarmement »",
+              "note": "saisir le code, sur la fiche « codes de la réception », puis valider"
+            },
+            {
+              "verbe": "Même chose sur l'",
+              "pastille": "écran du bas"
+            },
+            {
+              "verbe": "Tester sur la",
+              "pastille": "porte du restaurant"
+            }
+          ]
+        },
+        {
+          "titre": "Groupes scolaires : exercice incendie",
+          "lignes": [
+            {
+              "verbe": "Donner à chaque professeur la",
+              "pastille": "fiche de son étage",
+              "note": "une école par étage : noter nom et prénom des élèves de chaque chambre ; une case vierge en plus au 2e étage"
+            },
+            {
+              "verbe": "À l'arrivée, proposer au professeur responsable un",
+              "pastille": "exercice d'évacuation incendie"
+            },
+            {
+              "verbe": "S'il refuse, faire signer la",
+              "pastille": "décharge",
+              "note": "après lui avoir expliqué l'alarme, les sorties de secours, le point de rassemblement et l'interdiction de prendre l'ascenseur ; 2 exemplaires, un pour le groupe, un pour l'hôtel, à signer pour l'hôtel et garder avec le dossier du groupe"
+            }
+          ],
+          "docs": [
+            [
+              "Fiches chambres en anglais · PDF, 3 pages : 1er, 2e, 3e étage",
+              "documents/room-lists-turan.pdf"
+            ],
+            [
+              "Décharge en anglais · PDF à imprimer",
+              "documents/fire-drill-waiver-turan.pdf"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reservation-ota",
+      "theme": "Réservation",
+      "titre": "Réservation en ligne",
+      "etapes": [
+        {
+          "titre": "Prise de la demande",
+          "texte": "La réservation arrive dans une notification Thaïs."
+        },
+        {
+          "titre": "Coordonnées",
+          "lignes": [
+            {
+              "verbe": "Vérifier le",
+              "pastille": "téléphone",
+              "note": "s'il manque, le récupérer sur Booking"
+            },
+            {
+              "verbe": "Vérifier l'",
+              "pastille": "e-mail",
+              "note": "semaine groupe : il arrive le jeudi, une semaine avant l'arrivée"
+            },
+            {
+              "verbe": "Renseigner le",
+              "pastille": "code postal",
+              "note": "00000 par défaut"
+            },
+            {
+              "verbe": "Renseigner la",
+              "pastille": "ville",
+              "note": "DIV par défaut"
+            },
+            {
+              "verbe": "Renseigner son",
+              "pastille": "pays",
+              "note": "si client étranger, saisir son n° de pièce d'identité dans « Modifier ce client »"
+            }
+          ]
+        },
+        {
+          "titre": "Séjour",
+          "lignes": [
+            {
+              "verbe": "Vérifier le",
+              "pastille": "nombre de personnes",
+              "note": "si une personne réserve plusieurs chambres : même code couleur sur toutes ses chambres"
+            },
+            {
+              "verbe": "Vérifier la",
+              "pastille": "disposition des chambres",
+              "note": "pas encore connue : relancer le client, et noter quand même une configuration dans l'onglet ménage de chaque chambre ; sans réponse, lit double",
+              "cas": {
+                "cas": "Catégorie vendue par le TO différente de Thaïs",
+                "texte": "Attribuer au client la catégorie vendue."
+              }
+            },
+            {
+              "verbe": "Vérifier la",
+              "pastille": "formule",
+              "note": "si demi-pension, ajouter l'icône restaurant",
+              "cas": {
+                "cas": "HotelBeds en demi-pension",
+                "texte": [
+                  "Repère : « BAR DP NRF (HB) » en commentaire.",
+                  "Saisir le dîner à la main dans l'onglet RESTO.",
+                  "Écrire « DP ne pas faire régler » et ajouter l'icône restaurant.",
+                  "À l'arrivée, le client paie seulement la taxe de séjour."
+                ]
+              }
+            },
+            {
+              "verbe": "Saisir les",
+              "pastille": "heures d'arrivée et de départ",
+              "note": "si on les connaît"
+            },
+            {
+              "verbe": "Si le client prolonge d'une nuit,",
+              "pastille": "recalculer le prix",
+              "note": "forcer dans Thaïs le recalcul des packages et du prix des nuitées ; écart de 40 € maximum avec Booking : on peut appliquer le prix payé sur Booking"
+            },
+            {
+              "verbe": "Renseigner les",
+              "pastille": "remarques",
+              "note": "les demandes du client en commentaire, ex. lit bébé ou lit double : l'équipe ménage les verra"
+            }
+          ]
+        },
+        {
+          "titre": "Encaissement",
+          "lignes": [
+            {
+              "verbe": "Suivre la",
+              "pastille": "politique d'annulation de la réservation"
+            },
+            {
+              "verbe": "Si",
+              "pastille": "non remboursable",
+              "note": "débiter la carte virtuelle, VCC, tout de suite"
+            },
+            {
+              "verbe": "Si",
+              "pastille": "annulation gratuite",
+              "note": "ne pas débiter la VCC"
+            },
+            {
+              "verbe": "Si",
+              "pastille": "no-show",
+              "note": "facturer dès que le client prévient, sinon le lendemain de son arrivée prévue"
+            },
+            {
+              "verbe": "Activer une",
+              "pastille": "relance VCC",
+              "note": "la plupart du temps, la politique d'annulation empêche de débiter la VCC tout de suite : programmer la relance pour le moment où on pourra la débiter, avec la date et l'heure, sinon elle arrive trop tôt ; la désactiver une fois traitée"
+            },
+            {
+              "verbe": "Si annulation, supprimer la",
+              "pastille": "relance VCC",
+              "note": "rappel de débit"
+            }
+          ]
+        },
+        {
+          "titre": "Débiter la carte virtuelle VCC",
+          "lignes": [
+            {
+              "verbe": "Trouver le",
+              "pastille": "montant",
+              "note": "« VCC Current Balance », ou Booking → Infos de paiement → Carte de crédit virtuelle"
+            },
+            {
+              "verbe": "Aller dans",
+              "pastille": "facturation",
+              "note": "« + Arrhes » → Carte bancaire → « Carte Booking »"
+            },
+            {
+              "verbe": "Vérifier le",
+              "pastille": "montant",
+              "note": "il doit être égal à celui de la chambre, sauf prestations ajoutées après la réservation"
+            },
+            {
+              "verbe": "Cliquer sur",
+              "pastille": "encaisser",
+              "note": "la ligne apparaît dans Arrhes – Payline"
+            }
+          ]
+        },
+        {
+          "titre": "Valider",
+          "lignes": [
+            {
+              "verbe": "Cliquer sur la petite",
+              "pastille": "coche",
+              "note": "à gauche des dates de séjour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reservation-telephone",
+      "theme": "Réservation",
+      "titre": "Réservation par téléphone",
+      "groupes": [
+        {
+          "titre": "Saisir la réservation",
+          "etapes": [
+            {
+              "titre": "Prise de la demande",
+              "texte": [
+                "Ouvrir Thaïs et aller sur l'onglet Planning.",
+                "Sélectionner la plage de séjour.",
+                "Demander les informations du client :"
+              ],
+              "pastilles": [
+                "nom",
+                "nombre de personnes",
+                "âge",
+                "demi-pension",
+                "e-mail",
+                "téléphone"
+              ],
+              "suite": "Puis annoncer le prix."
+            },
+            {
+              "titre": "Coordonnées",
+              "lignes": [
+                {
+                  "verbe": "Renseigner le",
+                  "pastille": "code postal",
+                  "note": "00000 par défaut"
+                },
+                {
+                  "verbe": "Renseigner la",
+                  "pastille": "ville",
+                  "note": "DIV par défaut"
+                },
+                {
+                  "verbe": "Renseigner son",
+                  "pastille": "pays",
+                  "note": "si client étranger, saisir son n° de pièce d'identité dans « Modifier ce client »"
+                }
+              ]
+            },
+            {
+              "titre": "Séjour",
+              "lignes": [
+                {
+                  "verbe": "Vérifier le",
+                  "pastille": "nombre de personnes",
+                  "note": "si une personne réserve plusieurs chambres : même code couleur sur toutes ses chambres"
+                },
+                {
+                  "verbe": "Vérifier la",
+                  "pastille": "disposition des chambres",
+                  "note": "pas encore connue : relancer le client, et noter quand même une configuration dans l'onglet ménage de chaque chambre ; sans réponse, lit double"
+                },
+                {
+                  "verbe": "Vérifier la",
+                  "pastille": "formule",
+                  "note": "si demi-pension, ajouter l'icône restaurant"
+                },
+                {
+                  "verbe": "Saisir les",
+                  "pastille": "heures d'arrivée et de départ",
+                  "note": "si on les connaît"
+                },
+                {
+                  "verbe": "Renseigner les",
+                  "pastille": "remarques",
+                  "note": "les demandes du client en commentaire, ex. lit bébé ou lit double : l'équipe ménage les verra"
+                }
+              ]
+            },
+            {
+              "titre": "Encaissement",
+              "lignes": [
+                {
+                  "verbe": "Enregistrer la",
+                  "pastille": "carte bancaire",
+                  "note": "du client, dans « Chambres »"
+                }
+              ]
+            },
+            {
+              "titre": "Valider",
+              "lignes": [
+                {
+                  "verbe": "Cliquer sur la petite",
+                  "pastille": "coche",
+                  "note": "à gauche des dates de séjour"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "titre": "Règles et cas particuliers",
+          "etapes": [
+            {
+              "titre": "Politique d'annulation d'une réservation directe",
+              "lignes": [
+                {
+                  "verbe": "Lire le",
+                  "pastille": "tarif choisi",
+                  "note": "dans le mail de confirmation"
+                },
+                {
+                  "verbe": "Simuler les",
+                  "pastille": "mêmes dates",
+                  "note": "sur le site, pour voir la date limite d'annulation gratuite"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plateformes-to",
+      "theme": "Réservation",
+      "titre": "Plateformes et tour-opérateurs",
+      "etapes": [
+        {
+          "titre": "Règle pour toutes les OTA",
+          "lignes": [
+            {
+              "verbe": "Ne jamais",
+              "pastille": "annuler ni modifier",
+              "note": "c'est au client de passer par la plateforme : Booking, Expedia…"
+            },
+            {
+              "verbe": "Si l'OTA demande une",
+              "pastille": "annulation gratuite",
+              "note": "refuser : appliquer la politique non remboursable"
+            }
+          ]
+        },
+        {
+          "titre": "Expedia",
+          "texte": [
+            "VCC à traiter au check-in : activer la notification."
+          ],
+          "cas": [
+            {
+              "cas": "Remboursable",
+              "texte": "Annulation gratuite jusqu'à 30 jours avant l'arrivée."
+            },
+            {
+              "cas": "Non remboursable",
+              "texte": "Tout le séjour est dû à la réservation, même si le client ne vient pas."
+            }
+          ]
+        },
+        {
+          "titre": "Hotelbeds",
+          "lignes": [
+            {
+              "verbe": "On a accès à l'",
+              "pastille": "extranet Hotelbeds",
+              "note": "dans les favoris : onglet Bookings → dates du séjour"
+            },
+            {
+              "verbe": "Dedans : pas d'infos client, mais les",
+              "pastille": "infos de VCC"
+            }
+          ],
+          "cas": [
+            {
+              "cas": "Politique d'annulation",
+              "texte": "Politique inconnue."
+            }
+          ]
+        },
+        {
+          "titre": "Notre site (D-Edge)",
+          "texte": [
+            "Confirmation par mail. Pas de VCC : le paiement apparaît dans la réservation sur Payline."
+          ],
+          "cas": [
+            {
+              "cas": "Remboursable · TO",
+              "texte": "Annulation gratuite jusqu'à 21 jours avant l'arrivée. Acompte de 50 % à la réservation, remboursé en cas d'annulation dans ce délai ; le reste à l'arrivée."
+            },
+            {
+              "cas": "Non remboursable · TN",
+              "texte": "Tout le séjour est payé à la réservation."
+            },
+            {
+              "cas": "Retrouver la politique d'une réservation",
+              "texte": [
+                "Lire le tarif choisi dans le mail de confirmation.",
+                "Simuler les mêmes dates sur le site, pour voir la date limite d'annulation gratuite."
+              ]
+            }
+          ]
+        },
+        {
+          "titre": "Sunweb",
+          "texte": [
+            "VCC à traiter le jour de l'arrivée, au shift du matin : activer la notification.",
+            "Chaque jeudi, mail avec les coordonnées des clients : les relancer pour le couchage. Pas de mail : appeler notre contact Sunweb."
+          ],
+          "cas": [
+            {
+              "cas": "Politique d'annulation",
+              "texte": "Politique inconnue."
+            }
+          ]
+        },
+        {
+          "titre": "Heidi",
+          "texte": [
+            "VCC déjà dans la réservation : la confirmation indique « We have loaded the expected net price onto the card ».",
+            "Pas d'e-mail des clients : passer par le service réservation de Heidi, qui les prévient."
+          ],
+          "cas": [
+            {
+              "cas": "Politique d'annulation",
+              "texte": "Politique inconnue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloture-plbs",
+      "theme": "Paiement et caisse",
+      "titre": "Garantie bancaire PLBS",
+      "groupes": [
+        {
+          "titre": "Prendre et clôturer",
+          "etapes": [
+            {
+              "titre": "Prendre, au check-in",
+              "lignes": [
+                {
+                  "verbe": "Sur le TPE, taper",
+                  "pastille": "PLBS",
+                  "note": "300 € ; le client insère sa carte physique"
+                },
+                {
+                  "verbe": "Proposer le",
+                  "pastille": "ticket client",
+                  "note": "noter le n° de chambre sur le ticket commerçant"
+                }
+              ]
+            },
+            {
+              "titre": "Sortir les fiches",
+              "lignes": [
+                {
+                  "verbe": "Sortir les fiches des",
+                  "pastille": "clients partis"
+                }
+              ]
+            },
+            {
+              "titre": "Clôturer",
+              "lignes": [
+                {
+                  "verbe": "Jamais avant le",
+                  "pastille": "check-out"
+                },
+                {
+                  "verbe": "Sur le TPE : PLBS → Clôture →",
+                  "pastille": "n° de dossier client",
+                  "note": "en bas du ticket ; montant 0 €, puis valider"
+                },
+                {
+                  "verbe": "Agrafer le",
+                  "pastille": "ticket de clôture",
+                  "note": "sur la fiche client"
+                }
+              ]
+            },
+            {
+              "titre": "Classer",
+              "lignes": [
+                {
+                  "verbe": "Ranger dans le classeur",
+                  "pastille": "« CLÔTURE PLBS »"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "titre": "Cas particuliers",
+          "etapes": [
+            {
+              "titre": "Client qui dit avoir été débité",
+              "lignes": [
+                {
+                  "verbe": "Lui demander par mail une",
+                  "pastille": "photo de la preuve du débit"
+                },
+                {
+                  "verbe": "Comparer le",
+                  "pastille": "n° de dossier",
+                  "note": "avec le ticket agrafé sur sa fiche : d'où l'importance de toujours donner le ticket client"
+                }
+              ]
+            },
+            {
+              "titre": "Dossier introuvable dans le TPE",
+              "lignes": [
+                {
+                  "verbe": "La garantie se débloque seule au bout de",
+                  "pastille": "30 jours",
+                  "note": "l'assistance n'a pas de solution"
+                }
+              ]
+            },
+            {
+              "titre": "Remboursement",
+              "lignes": [
+                {
+                  "verbe": "Fait par le",
+                  "pastille": "service comptable",
+                  "note": "sans nous prévenir : ne pas promettre au client qu'on le recontactera"
+                }
+              ]
+            },
+            {
+              "titre": "Caution pour linge taché",
+              "lignes": [
+                {
+                  "verbe": "Prélever le",
+                  "pastille": "montant",
+                  "note": "alèse 28 €, drap 15 € ; envoyer un mail au client"
+                },
+                {
+                  "verbe": "Clôturer les cautions en",
+                  "pastille": "fin de journée"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facture",
+      "theme": "Paiement et caisse",
+      "titre": "Facture",
+      "etapes": [
+        {
+          "titre": "Attendre que tout soit payé",
+          "lignes": [
+            {
+              "verbe": "Pas de facture avant le",
+              "pastille": "paiement complet",
+              "note": "sinon les paiements sont coupés en deux factures, sans retour possible"
+            },
+            {
+              "verbe": "Pour un acompte, envoyer",
+              "pastille": "« la commande »",
+              "note": "depuis Thaïs, avec le récapitulatif de ce qui est déjà réglé"
+            }
+          ]
+        },
+        {
+          "titre": "Fiche client",
+          "lignes": [
+            {
+              "verbe": "Renseigner le",
+              "pastille": "code postal",
+              "note": "toujours 00000"
+            },
+            {
+              "verbe": "Renseigner la",
+              "pastille": "ville",
+              "note": "toujours DIV"
+            }
+          ]
+        },
+        {
+          "titre": "Particulier",
+          "lignes": [
+            {
+              "verbe": "Son",
+              "pastille": "adresse",
+              "note": "facultative dans la fiche"
+            }
+          ]
+        },
+        {
+          "titre": "Entreprise",
+          "lignes": [
+            {
+              "verbe": "Choisir",
+              "pastille": "« Entreprise »",
+              "note": "civilité STE"
+            },
+            {
+              "verbe": "Obligatoire :",
+              "pastille": "adresse, ville et n° de TVA"
+            },
+            {
+              "verbe": "Si le nom de l'entreprise remplace celui du client, noter ses nom et prénom dans le",
+              "pastille": "rooming"
+            }
+          ]
+        },
+        {
+          "titre": "Créer",
+          "lignes": [
+            {
+              "verbe": "Cliquer sur",
+              "pastille": "« Créer la facture »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caisse",
+      "theme": "Paiement et caisse",
+      "titre": "Clôturer la caisse",
+      "etapes": [
+        {
+          "titre": "Contrôle",
+          "lignes": [
+            {
+              "verbe": "Vérifier tous les",
+              "pastille": "modes de paiement",
+              "note": "Thaïs → Contrôle de caisse → utilisateurs : ton nom + Support, s'il apparaît"
+            }
+          ]
+        },
+        {
+          "titre": "Espèces",
+          "lignes": [
+            {
+              "verbe": "Les mettre à part dans une",
+              "pastille": "enveloppe « CAISSE »",
+              "note": "avec la date et ton nom"
+            }
+          ]
+        },
+        {
+          "titre": "Chèques ANCV",
+          "lignes": [
+            {
+              "verbe": "Vérifier le",
+              "pastille": "montant récupéré",
+              "note": "chèques tamponnés, avec nom et adresse écrits"
+            }
+          ]
+        },
+        {
+          "titre": "Carte bancaire",
+          "lignes": [
+            {
+              "verbe": "Comparer les",
+              "pastille": "totaux",
+              "note": "le total Thaïs doit être égal au total du TPE"
+            },
+            {
+              "verbe": "Lancer la",
+              "pastille": "télécollecte",
+              "note": "sur le TPE : rond bleu « LT » en haut à droite → Lancement TLC"
+            },
+            {
+              "verbe": "Agrafer ensemble les",
+              "pastille": "tickets CB et télécollectes"
+            }
+          ]
+        },
+        {
+          "titre": "Clôture Z",
+          "lignes": [
+            {
+              "verbe": "Dans Thaïs,",
+              "pastille": "Clôture Z",
+              "note": "onglet PDF → Impression, puis « Clôture », bouton bleu en bas"
+            },
+            {
+              "verbe": "Ranger dans la",
+              "pastille": "petite caisse",
+              "note": "avec la télécollecte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shift-matin",
+      "theme": "Tâches du shift",
+      "titre": "Checklist matin",
+      "puces": true,
+      "anciennesPositions": [
+        "m-badger-scalo-debut",
+        "m-passation-nuit",
+        "m-musique-youtube",
+        "m-allumer-tele",
+        "m-thais-se-connecter",
+        "m-connecter-thais-verifier-cloture",
+        "m-traiter-reservations-spa",
+        "m-entre-deux-departs-traiter",
+        "m-traiter-notifications-vcc",
+        "m-entre-deux-departs-repondre",
+        "m-traiter-messages-booking",
+        "m-entre-deux-departs-appels-manques",
+        "m-aide-mise-place-pdj",
+        "m-reperer-clients-qui-partent",
+        "m-faire-check-out-fil",
+        "m-check-out-recuperer-cartes",
+        "m-check-out-envoyer-chambre-menage",
+        "m-verifier-que-toutes-cartes",
+        "m-reinitialiser-casiers-ski-room",
+        "m-encoder-cartes-arrivees-jour",
+        "m-plbs-sortir-fiches",
+        "m-sortir-classeur-jaune-fiches",
+        "m-plbs-ranger-fiches",
+        "m-ranger-fiche-menage-dans",
+        "m-passation-soir",
+        "m-deconnecter-thais",
+        "m-badger-scalo-fin"
+      ],
+      "groupes": [
+        {
+          "titre": "Ouverture",
+          "etapes": [
+            {
+              "id": "m-badger-scalo-debut",
+              "texte": "Badger.",
+              "sous": "Skello"
+            },
+            {
+              "id": "m-passation-nuit",
+              "texte": "Passation - Nuit",
+              "details": {
+                "titre": "Cas particuliers",
+                "items": [
+                  {
+                    "cas": "Arrivée tardive :",
+                    "texte": "le client doit venir faire son check-in avant midi. Sinon, l'appeler."
+                  },
+                  {
+                    "cas": "No-show :",
+                    "texte": "sur Thaïs, mettre les participants à 0 dans le dossier client, puis passer la chambre en « Propre » sur la fiche ménage. Encaisser le montant dû si c'est possible, puis déclarer le no-show sur Booking. Prévenir l'équipe du petit-déjeuner."
+                  },
+                  {
+                    "cas": "Départ dans la nuit :",
+                    "texte": "faire le check-out sur Thaïs, puis prévenir l'équipe ménage que la chambre est libre."
+                  }
+                ]
+              }
+            },
+            {
+              "id": "m-musique-youtube",
+              "texte": "Mettre la musique.",
+              "sous": "YouTube"
+            },
+            {
+              "id": "m-allumer-tele",
+              "texte": "Allumer la télé."
+            },
+            {
+              "id": "m-thais-se-connecter",
+              "texte": "Se connecter.",
+              "sous": "Thaïs"
+            },
+            {
+              "id": "m-connecter-thais-verifier-cloture",
+              "texte": "Vérifier la clôture des caisses.",
+              "sous": "Thaïs"
+            },
+            {
+              "id": "m-traiter-reservations-spa",
+              "texte": "Traiter les réservations spa.",
+              "sous": "Thaïs",
+              "lien": "ouverture-spa"
+            }
+          ]
+        },
+        {
+          "titre": "Pendant le shift",
+          "etapes": [
+            {
+              "id": "m-entre-deux-departs-traiter",
+              "texte": "Traiter les nouvelles réservations.",
+              "lien": "reservation-ota",
+              "sous": "Thaïs",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "m-traiter-notifications-vcc",
+              "texte": "Traiter les notifications (VCC).",
+              "sous": "Thaïs",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "m-entre-deux-departs-repondre",
+              "texte": "Traiter les mails.",
+              "sous": "Outlook",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "m-entre-deux-departs-appels-manques",
+              "texte": "Consulter les appels manqués.",
+              "sous": "Téléphone",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "m-aide-mise-place-pdj",
+              "texte": "Aide service",
+              "sous": "Petit-déjeuner"
+            },
+            {
+              "id": "m-reperer-clients-qui-partent",
+              "texte": "Identifier les clients qui partent aujourd'hui et qui ont un solde à payer.",
+              "bloc": "Check-out (jusqu'à 10h)"
+            },
+            {
+              "id": "m-faire-check-out-fil",
+              "texte": "Encaisser le solde s'il en reste un.",
+              "lien": "check-out",
+              "details": {
+                "titre": "Encaisser un solde",
+                "items": [
+                  "Onglet Facturation → demander au client s'il veut une facture.",
+                  "« Créer la facture » → choisir le mode de règlement → Encaisser."
+                ]
+              },
+              "sous": "À chaque départ",
+              "bloc": "Check-out (jusqu'à 10h)"
+            },
+            {
+              "id": "m-check-out-recuperer-cartes",
+              "texte": "Récupérer les cartes de chambre.",
+              "sous": "À chaque départ",
+              "bloc": "Check-out (jusqu'à 10h)"
+            },
+            {
+              "id": "m-check-out-envoyer-chambre-menage",
+              "texte": "Envoyer le numéro de la chambre libérée dans le groupe ménage.",
+              "sous": "À chaque départ",
+              "bloc": "Check-out (jusqu'à 10h)"
+            }
+          ]
+        },
+        {
+          "titre": "Après les départs",
+          "etapes": [
+            {
+              "id": "m-verifier-que-toutes-cartes",
+              "texte": "Vérifier que toutes les cartes de chambre sont rendues, sinon appeler les clients concernés."
+            },
+            {
+              "id": "m-reinitialiser-casiers-ski-room",
+              "texte": "Réinitialiser les casiers de la ski room des clients partis avec la liste des départs."
+            },
+            {
+              "id": "m-encoder-cartes-arrivees-jour",
+              "texte": "Encoder les cartes des arrivées du jour."
+            }
+          ]
+        },
+        {
+          "titre": "Clôture",
+          "etapes": [
+            {
+              "id": "m-sortir-classeur-jaune-fiches",
+              "texte": "Clôturer les PLBS.",
+              "sous": "PLBS",
+              "lien": "cloture-plbs"
+            },
+            {
+              "id": "m-ranger-fiche-menage-dans",
+              "texte": "Ranger la fiche ménage dans le classeur « CLÔTURE PLBS ».",
+              "surligne": true
+            },
+            {
+              "id": "m-deconnecter-thais",
+              "texte": "Se déconnecter.",
+              "sous": "Thaïs"
+            },
+            {
+              "id": "m-badger-scalo-fin",
+              "texte": "Badger.",
+              "sous": "Skello"
+            }
+          ]
+        }
+      ],
+      "checklist": true,
+      "resume": "Dans l'ordre de la matinée : certaines tâches attendent que tous les clients soient partis."
+    },
+    {
+      "id": "shift-apres-midi",
+      "theme": "Tâches du shift",
+      "titre": "Checklist soir",
+      "anciennesPositions": [
+        "s-badger-scalo-debut",
+        "s-passation-matin",
+        "s-allumer-tele",
+        "s-thais-se-connecter",
+        "s-connecter-thais-verifier-reservations",
+        "s-thais-arrivees-du-jour",
+        "s-traiter-notifications-thais-nouvelles",
+        "s-traiter-notifications-vcc",
+        "s-repondre-mails-clients",
+        "s-traiter-messages-booking",
+        "s-consulter-appels-manques",
+        "s-accueillir-clients-arrivee",
+        "s-preparer-arrivees-lendemain-fiche",
+        "s-faire-fiche-menage-arrivees",
+        "s-fiche-menage-mettre-a-jour",
+        "s-whatsapp-envoyer-laurence-nombre",
+        "s-aide-service-plonge-debarrassage",
+        "s-imprimer-liste-departs-lendemain",
+        "s-nettoyer-machine-cafe-optionnel",
+        "s-cloturer-caisse",
+        "s-ranger-caisse-especes-rouge",
+        "s-passation-nuit",
+        "s-deconnecter-thais",
+        "s-badger-scalo-fin"
+      ],
+      "groupes": [
+        {
+          "titre": "Ouverture",
+          "etapes": [
+            {
+              "id": "s-badger-scalo-debut",
+              "texte": "Badger.",
+              "sous": "Skello"
+            },
+            {
+              "id": "s-passation-matin",
+              "texte": "Passation - Matin"
+            },
+            {
+              "id": "s-allumer-tele",
+              "texte": "Allumer la télé."
+            },
+            {
+              "id": "s-thais-se-connecter",
+              "texte": "Se connecter.",
+              "sous": "Thaïs"
+            },
+            {
+              "id": "s-connecter-thais-verifier-reservations",
+              "texte": "Traiter les réservations spa.",
+              "lien": "ouverture-spa",
+              "sous": "Thaïs"
+            },
+            {
+              "id": "s-thais-arrivees-du-jour",
+              "texte": "Prendre connaissance des arrivées du jour.",
+              "sous": "Thaïs"
+            }
+          ]
+        },
+        {
+          "titre": "Pendant le shift",
+          "etapes": [
+            {
+              "id": "s-traiter-notifications-thais-nouvelles",
+              "texte": "Traiter les nouvelles réservations.",
+              "lien": "reservation-ota",
+              "sous": "Thaïs",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "s-traiter-notifications-vcc",
+              "texte": "Traiter les notifications (VCC).",
+              "sous": "Thaïs",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "s-repondre-mails-clients",
+              "texte": "Traiter les mails.",
+              "sous": "Outlook",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "s-consulter-appels-manques",
+              "texte": "Consulter les appels manqués.",
+              "sous": "Téléphone",
+              "bloc": "Vérifier les messages"
+            },
+            {
+              "id": "s-accueillir-clients-arrivee",
+              "texte": "Accueillir les clients en arrivée.",
+              "lien": "check-in"
+            },
+            {
+              "id": "s-aide-service-plonge-debarrassage",
+              "texte": "Aide service",
+              "sous": "Restaurant"
+            }
+          ]
+        },
+        {
+          "titre": "Préparer demain",
+          "etapes": [
+            {
+              "id": "s-faire-fiche-menage-arrivees",
+              "texte": "Faire la fiche ménage du lendemain.",
+              "page": [
+                "Page Fiche ménage",
+                "#/fiche-menage"
+              ]
+            },
+            {
+              "id": "s-fiche-menage-mettre-a-jour",
+              "texte": "La mettre à jour en cas d'annulation ou de réservation de dernière minute.",
+              "sous": "Fiche ménage"
+            },
+            {
+              "id": "s-whatsapp-envoyer-laurence-nombre",
+              "texte": "Envoyer à Laurence le nombre de petits-déjeuners du lendemain.",
+              "sous": "WhatsApp"
+            },
+            {
+              "id": "s-preparer-arrivees-lendemain-fiche",
+              "texte": "Imprimer les fiches arrivées du lendemain.",
+              "sous": "Thaïs"
+            }
+          ]
+        },
+        {
+          "titre": "Clôture",
+          "etapes": [
+            {
+              "id": "s-nettoyer-machine-cafe-optionnel",
+              "texte": "Préparer l'espace café, nettoyer la machine à café."
+            },
+            {
+              "id": "s-cloturer-caisse",
+              "texte": "Clôturer la caisse.",
+              "lien": "caisse",
+              "sous": "Caisse"
+            },
+            {
+              "id": "s-ranger-caisse-especes-rouge",
+              "texte": "Ranger la caisse espèces rouge dans la réserve.",
+              "sous": "Caisse"
+            },
+            {
+              "id": "s-deconnecter-thais",
+              "texte": "Se déconnecter.",
+              "sous": "Thaïs",
+              "surligne": true
+            },
+            {
+              "id": "s-badger-scalo-fin",
+              "texte": "Badger.",
+              "sous": "Skello"
+            }
+          ]
+        }
+      ],
+      "checklist": true,
+      "resume": "Dans l'ordre de l'après-midi et de la soirée."
+    },
+    {
+      "id": "shift-nuit",
+      "theme": "Tâches du shift",
+      "titre": "Checklist nuit",
+      "checklist": true,
+      "anciennesPositions": [
+        "n-badger-scalo-debut",
+        "n-spa-remettre-couverture-noire",
+        "n-spa-ouvrir-porte-hammam",
+        "n-porte-acces-spa-fermee",
+        "n-eteindre-couloir-spa",
+        "n-spa-eteindre-sauna-hammam",
+        "n-eteindre-interrupteurs-bureau",
+        "n-baisser-musique",
+        "n-porte-moins-1-fermee",
+        "n-eteindre-salle-seminaire",
+        "n-eteindre-moins-2-moins-3",
+        "n-lingerie-1-laver-secher",
+        "n-lingerie-plier-serviettes",
+        "n-prepa-petit-dejeuner",
+        "n-menage-reception",
+        "n-spa-enlever-couverture",
+        "n-badger-scalo-fin"
+      ],
+      "groupes": [
+        {
+          "titre": "Ouverture",
+          "etapes": [
+            {
+              "id": "n-badger-scalo-debut",
+              "texte": "Badger.",
+              "sous": "Skello"
+            },
+            {
+              "id": "n-passation-soir",
+              "texte": "Passation - Soir",
+              "details": {
+                "titre": "",
+                "items": [
+                  "Arrivées tardives.",
+                  "Serviettes du spa à mettre à sécher.",
+                  "Papiers des casiers à skis à découper."
+                ]
+              }
+            },
+            {
+              "id": "n-spa-remettre-couverture-noire",
+              "texte": "Remettre la couverture noire du jacuzzi.",
+              "sous": "Spa"
+            },
+            {
+              "id": "n-spa-ouvrir-porte-hammam",
+              "texte": "Ouvrir la porte du hammam.",
+              "sous": "Spa"
+            },
+            {
+              "id": "n-porte-acces-spa-fermee",
+              "texte": "Vérifier que la porte d'accès au spa est fermée.",
+              "sous": "Spa"
+            },
+            {
+              "id": "n-eteindre-couloir-spa",
+              "texte": "Éteindre la lumière du couloir du spa.",
+              "sous": "Spa"
+            },
+            {
+              "id": "n-spa-eteindre-sauna-hammam",
+              "texte": "Éteindre le sauna et le hammam.",
+              "sous": "Spa"
+            }
+          ]
+        },
+        {
+          "titre": "Pendant le shift",
+          "etapes": [
+            {
+              "id": "n-eteindre-interrupteurs-bureau",
+              "texte": "Éteindre les interrupteurs du bureau.",
+              "sous": "Fermeture"
+            },
+            {
+              "id": "n-baisser-musique",
+              "texte": "Baisser la musique.",
+              "sous": "Fermeture"
+            },
+            {
+              "id": "n-porte-moins-1-fermee",
+              "texte": "Vérifier que la porte du -1 est fermée.",
+              "sous": "Fermeture"
+            },
+            {
+              "id": "n-eteindre-salle-seminaire",
+              "texte": "Éteindre la lumière de la salle de séminaire.",
+              "sous": "Fermeture"
+            },
+            {
+              "id": "n-eteindre-moins-2-moins-3",
+              "texte": "Éteindre les lumières du -2 et du -3.",
+              "sous": "Fermeture"
+            },
+            {
+              "id": "n-lingerie-1-laver-secher",
+              "texte": "Laver et sécher les serviettes du spa, torchons, chiffons et serpillières.",
+              "sous": "Lingerie"
+            },
+            {
+              "id": "n-lingerie-plier-serviettes",
+              "texte": "Plier les serviettes du spa en 4.",
+              "sous": "Lingerie"
+            }
+          ]
+        },
+        {
+          "titre": "Préparer demain",
+          "etapes": [
+            {
+              "id": "n-prepa-petit-dejeuner",
+              "texte": "Préparer le petit-déjeuner (viennoiseries)."
+            },
+            {
+              "id": "n-spa-enlever-couverture",
+              "texte": "Enlever la couverture noire du jacuzzi.",
+              "sous": "Spa"
+            }
+          ]
+        },
+        {
+          "titre": "Clôture",
+          "etapes": [
+            {
+              "id": "n-menage-reception",
+              "texte": "Faire le ménage de la réception."
+            },
+            {
+              "id": "n-badger-scalo-fin",
+              "texte": "Badger.",
+              "sous": "Skello"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
